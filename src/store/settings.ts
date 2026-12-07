@@ -10,9 +10,14 @@ export interface SettingsState {
   confetti: boolean;
   playerNames: string[];
   importedSets: QuestionSet[];
-  set: (p: Partial<Omit<SettingsState, 'set' | 'addSet' | 'removeSet'>>) => void;
+  /** The classes this user picked from the library. null = hasn't picked yet. */
+  myClasses: string[] | null;
+  /** True once the user finished the first-visit class picker. */
+  pickedClasses: boolean;
+  set: (p: Partial<Omit<SettingsState, 'set' | 'addSet' | 'removeSet' | 'toggleClass'>>) => void;
   addSet: (s: QuestionSet) => void;
   removeSet: (id: string) => void;
+  toggleClass: (id: string, on?: boolean) => void;
 }
 
 const prefersReduced = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -27,9 +32,24 @@ export const useSettings = create<SettingsState>()(
       confetti: true,
       playerNames: ['Player 1', 'Player 2'],
       importedSets: [],
+      myClasses: null,
+      pickedClasses: false,
       set: (p) => set(p),
-      addSet: (s) => set((st) => ({ importedSets: [...st.importedSets.filter((x) => x.id !== s.id), s] })),
-      removeSet: (id) => set((st) => ({ importedSets: st.importedSets.filter((x) => x.id !== id) })),
+      addSet: (s) => set((st) => ({
+        importedSets: [...st.importedSets.filter((x) => x.id !== s.id), s],
+        myClasses: [...(st.myClasses ?? []).filter((x) => x !== s.id), s.id],
+      })),
+      removeSet: (id) => set((st) => ({
+        importedSets: st.importedSets.filter((x) => x.id !== id),
+        myClasses: st.myClasses?.filter((x) => x !== id) ?? null,
+      })),
+      toggleClass: (id, on) => set((st) => {
+        const cur = st.myClasses ?? [];
+        const has = cur.includes(id);
+        const want = on ?? !has;
+        if (want === has) return { myClasses: cur };
+        return { myClasses: want ? [...cur, id] : cur.filter((x) => x !== id) };
+      }),
     }),
     { name: 'frg-settings', version: 1 },
   ),

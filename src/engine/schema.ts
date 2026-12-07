@@ -100,6 +100,8 @@ export const QuestionSet = z.object({
   icon: z.string().optional(),
   description: z.string().optional(),
   examDate: z.string().optional(),
+  /** Optional, to tell apart the same course taught by different teachers. */
+  teacher: z.string().optional(),
   units: z.array(Unit).min(1),
   items: z.array(Item).min(1),
 });

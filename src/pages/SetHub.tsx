@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useSet } from '../engine/useSets';
 import { useProgress } from '../store/progress';
+import { useSettings } from '../store/settings';
 import { summarize, daysUntil } from '../engine/mastery';
 import { ProgressRing, MasteryBar } from '../components/ProgressRing';
 import { MODES } from '../modes/registry';
@@ -26,6 +27,8 @@ export function SetHub() {
   const highScores = useProgress((s) => s.highScores);
   const unitSel = useProgress((s) => (setId ? s.unitSelection[setId] : undefined));
   const { setUnits, toggleStar, resetSet } = useProgress.getState();
+  const inMine = useSettings((s) => !!setId && (s.myClasses ?? []).includes(setId));
+  const toggleClass = useSettings((s) => s.toggleClass);
   const [query, setQuery] = useState('');
   const [levelFilter, setLevelFilter] = useState<string>('all');
   const [showItems, setShowItems] = useState(false);
@@ -80,13 +83,16 @@ export function SetHub() {
 
   return (
     <div className="page hub" style={{ ['--accent' as string]: accent }}>
-      <Link to="/" className="back">← Library</Link>
+      <Link to="/" className="back">← Home</Link>
       <header className="hub-head">
         <div className="hub-icon">{set.icon ?? '📘'}</div>
         <div className="hub-title">
-          <p className="eyebrow">{set.subject}{d !== null && d >= 0 && <> · <span className={d <= 3 ? 'urgent' : ''}>exam {d === 0 ? 'today' : `in ${d} day${d === 1 ? '' : 's'}`}</span></>}</p>
+          <p className="eyebrow">{set.subject}{set.teacher && <> · {set.teacher}</>}{d !== null && d >= 0 && <> · <span className={d <= 3 ? 'urgent' : ''}>exam {d === 0 ? 'today' : `in ${d} day${d === 1 ? '' : 's'}`}</span></>}</p>
           <h1>{set.title}</h1>
           {set.description && <p className="muted">{set.description}</p>}
+          <button className={`btn btn-sm ${inMine ? 'btn-ghost' : 'btn-primary'}`} style={{ marginTop: '.8rem' }} onClick={() => toggleClass(set.id)}>
+            {inMine ? '✓ In my classes' : '+ Add to my classes'}
+          </button>
         </div>
         <div className="hub-ring">
           <ProgressRing value={overall.pct} size={96} stroke={9} />

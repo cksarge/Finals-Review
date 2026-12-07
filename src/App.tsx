@@ -11,6 +11,7 @@ const ModeShell = lazy(() => import('./pages/ModeShell'));
 const Stats = lazy(() => import('./pages/Stats'));
 const Settings = lazy(() => import('./pages/Settings'));
 const Import = lazy(() => import('./pages/Import'));
+const Classes = lazy(() => import('./pages/Classes'));
 
 /** Remount the mode shell whenever the set or mode changes so settings don't leak between modes. */
 function ModeRoute() {
@@ -42,6 +43,7 @@ export function App() {
               <Route path="/" element={<Home />} />
               <Route path="/set/:setId" element={<SetHub />} />
               <Route path="/set/:setId/play/:modeId" element={<ModeRoute />} />
+              <Route path="/classes" element={<Classes />} />
               <Route path="/stats" element={<Stats />} />
               <Route path="/settings" element={<Settings />} />
               <Route path="/import" element={<Import />} />

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useProgress, levelInfo, today } from '../store/progress';
-import { useSets } from '../engine/useSets';
+import { useSets, useMyClasses } from '../engine/useSets';
 import { summarizeSet } from '../engine/mastery';
 import { MasteryBar, ProgressRing } from '../components/ProgressRing';
 import { BADGES } from '../engine/badges';
@@ -30,6 +30,7 @@ function Heatmap({ daily }: { daily: Record<string, number> }) {
 export default function Stats() {
   const p = useProgress();
   const sets = useSets();
+  const mine = useMyClasses();
   const lv = levelInfo(p.xp);
   const acc = p.totalAnswered ? p.totalCorrect / p.totalAnswered : 0;
   const mastered = Object.values(p.stats).filter((s) => s.box >= 5).length;
@@ -52,7 +53,8 @@ export default function Stats() {
 
       <section className="card-section">
         <h2>Mastery by class</h2>
-        {sets.map((s) => {
+        {mine.sets.length === 0 && <p className="muted">Add classes from the <Link to="/classes">class library</Link> to track them here.</p>}
+        {mine.sets.map((s) => {
           const m = summarizeSet(s, p.stats);
           return (
             <Link to={`/set/${s.id}`} key={s.id} className="stat-set" style={{ ['--accent' as string]: s.color ?? '#7c5cff' }}>

@@ -29,7 +29,7 @@ export default function Settings() {
   const exportProgress = () => {
     const { stats, starred, xp, totalAnswered, totalCorrect, streak, daily, highScores, modePlays, badges, history, unitSelection, lastSetId } = useProgress.getState();
     download(`final-review-progress-${new Date().toISOString().slice(0, 10)}.json`,
-      { kind: 'final-review-progress', version: 1, data: { stats, starred, xp, totalAnswered, totalCorrect, streak, daily, highScores, modePlays, badges, history, unitSelection, lastSetId } });
+      { kind: 'final-review-progress', version: 1, myClasses: useSettings.getState().myClasses, data: { stats, starred, xp, totalAnswered, totalCorrect, streak, daily, highScores, modePlays, badges, history, unitSelection, lastSetId } });
   };
 
   const importProgress = async (f: File) => {
@@ -38,6 +38,7 @@ export default function Settings() {
       if (j.kind !== 'final-review-progress') throw new Error('Not a progress file');
       if (!confirm('Replace your current progress with this file?')) return;
       useProgress.getState().importState(j.data);
+      if (Array.isArray(j.myClasses)) useSettings.getState().set({ myClasses: j.myClasses, pickedClasses: true });
       toast({ icon: '✅', title: 'Progress restored', tone: 'good' });
     } catch (e) {
       toast({ icon: '⚠️', title: 'Could not import', body: String((e as Error).message), tone: 'bad' });

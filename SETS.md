@@ -1,6 +1,6 @@
 # Question set format
 
-Each class is **one JSON file** in `src/sets/`. Files are found automatically, so you never touch code to add a class.
+Each class is **one JSON file** in `src/sets/`. Every class appears in the site's **Class library**, and each visitor picks the ones they take (saved in their browser). Files are found automatically, so you never touch code to add a class.
 Run `npm run validate-sets` after editing (it also runs before every build).
 
 ```jsonc
@@ -12,6 +12,7 @@ Run `npm run validate-sets` after editing (it also runs before every build).
   "icon": "🦅",                      // optional emoji
   "description": "Units 1–9",       // optional
   "examDate": "2026-12-16",         // optional → countdown on the home page
+  "teacher": "Mr. Smith",           // optional → tells apart the same course with different teachers
   "units": [{ "id": "u1", "title": "Unit 1: Colonization" }],
   "items": [ /* see below */ ]
 }
@@ -46,6 +47,10 @@ Any text field supports:
 - `order` → study modes, Sequence Sort.
 - Match Grid → `term`, `short`, `numeric`, short `mcq`.
 - Meteor Defense / Gap Racer → items with short typed answers.
+
+## Friends' classes
+
+Give each person's version of a class its own file and a unique `id`, e.g. `spanish-1-garcia` vs `spanish-1-lopez`, and set `teacher` so they're easy to tell apart in the library.
 
 ## Checklist for converting a study guide (PDF → set)
 

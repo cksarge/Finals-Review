@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { useSets } from '../engine/useSets';
+import { useMyClasses } from '../engine/useSets';
+import { ClassPicker } from './Classes';
 import { useProgress, levelInfo, today } from '../store/progress';
 import { summarizeSet, daysUntil } from '../engine/mastery';
 import { ProgressRing, MasteryBar } from '../components/ProgressRing';
@@ -16,7 +17,7 @@ function greeting() {
 }
 
 export function Home() {
-  const sets = useSets();
+  const { chosen, sets } = useMyClasses();
   const stats = useProgress((s) => s.stats);
   const xp = useProgress((s) => s.xp);
   const daily = useProgress((s) => s.daily);
@@ -31,6 +32,8 @@ export function Home() {
     .map((s) => ({ s, d: daysUntil(s.examDate) }))
     .filter((x) => x.d !== null && x.d >= 0)
     .sort((a, b) => a.d! - b.d!);
+
+  if (!chosen) return <div className="page"><ClassPicker onboarding /></div>;
 
   return (
     <div className="page home">
@@ -50,6 +53,7 @@ export function Home() {
           <div className="hero-actions">
             {last && <Link className="btn btn-primary btn-lg" to={`/set/${last.id}/play/learn`}>Continue: {last.title}</Link>}
             {last && <Link className="btn btn-lg" to={`/set/${last.id}/play/${gotd.id}`}>{gotd.icon} Game of the day: {gotd.name}</Link>}
+            {!last && <Link className="btn btn-primary btn-lg" to="/classes">Pick your classes</Link>}
           </div>
         </motion.div>
         <motion.div className="hero-side" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 }}>
@@ -77,7 +81,7 @@ export function Home() {
 
       <div className="section-head">
         <h2>Your classes</h2>
-        <Link to="/import" className="btn btn-ghost btn-sm">+ Import a set</Link>
+        <Link to="/classes" className="btn btn-ghost btn-sm">Edit classes</Link>
       </div>
       <div className="set-grid">
         {sets.map((s, i) => {
@@ -91,7 +95,7 @@ export function Home() {
                   <ProgressRing value={m.pct} size={52} stroke={5} />
                 </div>
                 <h3>{s.title}</h3>
-                <p className="muted small">{s.subject} · {s.items.length} items · {s.units.length} units</p>
+                <p className="muted small">{s.subject}{s.teacher && <> · {s.teacher}</>} · {s.items.length} items · {s.units.length} units</p>
                 {s.description && <p className="set-desc">{s.description}</p>}
                 <MasteryBar counts={m.counts} />
                 <div className="set-card-foot">
@@ -103,10 +107,10 @@ export function Home() {
             </motion.div>
           );
         })}
-        <Link to="/import" className="set-card set-card-add">
+        <Link to="/classes" className="set-card set-card-add">
           <span className="add-plus">+</span>
-          <b>Add a question set</b>
-          <span className="muted small">Paste or drop a JSON set, or drop the file into <code>src/sets/</code></span>
+          <b>Add classes</b>
+          <span className="muted small">Browse every class in the library</span>
         </Link>
       </div>
     </div>

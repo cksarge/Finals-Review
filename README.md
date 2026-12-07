@@ -13,7 +13,7 @@ npm run build      # validates sets, type-checks, builds to dist/
 
 ## Add a class
 
-Drop a JSON file into `src/sets/` (format in [SETS.md](SETS.md)). That's it.
+Drop a JSON file into `src/sets/` (format in [SETS.md](SETS.md)). It shows up in the **Class library** for everyone; each visitor adds the classes they take on first visit (or later from the Classes tab), and that choice is stored in their own browser.
 You can also paste a set on the **Import** page to try it without rebuilding (stored in that browser only).
 
 ## Deploy to GitHub Pages

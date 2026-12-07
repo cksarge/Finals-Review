@@ -731,3 +731,23 @@ kbd {
 .mobile-nav a.active { color: var(--accent); }
 @media (max-width: 900px) { .main { padding-bottom: 5rem; } .is-playing .mobile-nav { display: none; } }
 .tile-m.tile-gone { visibility: hidden; }
+
+/* Class library */
+.onboard-head { text-align: center; max-width: 640px; margin: 1rem auto 2rem; }
+.onboard-head h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.pick-card { font: inherit; color: inherit; text-align: left; width: 100%; cursor: pointer; }
+.pick-card:not(.picked) { opacity: .82; }
+.pick-card.picked { border-color: color-mix(in srgb, var(--accent) 65%, var(--line)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); opacity: 1; }
+.pick-check {
+  width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem; font-weight: 800;
+  border: 2px solid var(--line); color: var(--muted); transition: .15s;
+}
+.pick-check.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.pick-label { margin-top: auto; padding-top: .6rem; font-size: .82rem; font-weight: 700; color: var(--muted); }
+.pick-card.picked .pick-label { color: var(--accent); }
+.classes-foot {
+  position: sticky; bottom: 1rem; margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+  padding: .9rem 1.2rem; border-radius: 18px; background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(10px);
+  border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+@media (max-width: 900px) { .classes-foot { bottom: 5rem; } }

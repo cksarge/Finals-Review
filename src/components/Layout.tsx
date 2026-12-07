@@ -23,7 +23,8 @@ export function Layout({ children }: { children: ReactNode }) {
           <span className="logo-text">Final<b>Review</b></span>
         </Link>
         <nav className="nav">
-          <NavLink to="/" end>Library</NavLink>
+          <NavLink to="/" end>Home</NavLink>
+          <NavLink to="/classes">Classes</NavLink>
           <NavLink to="/stats">Stats</NavLink>
           <NavLink to="/import">Import</NavLink>
           <NavLink to="/settings">Settings</NavLink>
@@ -42,7 +43,8 @@ export function Layout({ children }: { children: ReactNode }) {
       </header>
       <main className="main">{children}</main>
       <nav className="mobile-nav">
-        <NavLink to="/" end><span>📚</span>Library</NavLink>
+        <NavLink to="/" end><span>🏠</span>Home</NavLink>
+        <NavLink to="/classes"><span>📚</span>Classes</NavLink>
         <NavLink to="/stats"><span>📊</span>Stats</NavLink>
         <NavLink to="/import"><span>📥</span>Import</NavLink>
         <NavLink to="/settings"><span>⚙️</span>Settings</NavLink>
