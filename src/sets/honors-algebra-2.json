@@ -1,0 +1,1520 @@
+{
+ "id": "honors-algebra-2",
+ "title": "Honors Algebra 2",
+ "subject": "Math",
+ "color": "#3b82f6",
+ "icon": "📐",
+ "description": "Fall final: Final Review #1 and #2 (factoring, radicals, complex numbers, functions, absolute value, quadratics, systems, polynomials).",
+ "units": [
+  {
+   "id": "concepts",
+   "title": "Key Concepts"
+  },
+  {
+   "id": "factor",
+   "title": "Factoring & Simplifying"
+  },
+  {
+   "id": "complex",
+   "title": "Radicals & Complex Numbers"
+  },
+  {
+   "id": "functions",
+   "title": "Functions & Lines"
+  },
+  {
+   "id": "solve",
+   "title": "Equations & Inequalities"
+  },
+  {
+   "id": "quad",
+   "title": "Quadratics"
+  },
+  {
+   "id": "systems",
+   "title": "Systems"
+  },
+  {
+   "id": "poly",
+   "title": "Polynomials"
+  }
+ ],
+ "items": [
+  {
+   "id": "c1",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Standard form (quadratic)",
+   "definition": "$f(x) = ax^2 + bx + c$"
+  },
+  {
+   "id": "c2",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Vertex form",
+   "definition": "$f(x) = a(x-h)^2 + k$, vertex at $(h, k)$"
+  },
+  {
+   "id": "c3",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Factored (intercept) form",
+   "definition": "$f(x) = a(x-p)(x-q)$, x-intercepts at $p$ and $q$"
+  },
+  {
+   "id": "c4",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Quadratic formula",
+   "definition": "$x = \\dfrac{-b \\pm \\sqrt{b^2-4ac}}{2a}$"
+  },
+  {
+   "id": "c5",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Discriminant",
+   "definition": "$b^2 - 4ac$: tells how many real solutions a quadratic has"
+  },
+  {
+   "id": "c6",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Axis of symmetry",
+   "definition": "The vertical line $x = -\\dfrac{b}{2a}$ through the vertex"
+  },
+  {
+   "id": "c7",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Imaginary unit",
+   "definition": "$i = \\sqrt{-1}$, so $i^2 = -1$",
+   "accept": [
+    "i"
+   ]
+  },
+  {
+   "id": "c8",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Complex conjugate",
+   "definition": "For $a + bi$ it is $a - bi$; multiply by it to divide complex numbers",
+   "accept": [
+    "conjugate"
+   ]
+  },
+  {
+   "id": "c9",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Rational Root Theorem",
+   "definition": "Possible rational zeros are $\\pm\\dfrac{p}{q}$: factors of the constant over factors of the leading coefficient"
+  },
+  {
+   "id": "c10",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Multiplicity",
+   "definition": "How many times a zero repeats; even → graph touches the x-axis, odd → crosses it"
+  },
+  {
+   "id": "c11",
+   "unit": "concepts",
+   "type": "term",
+   "term": "End behavior",
+   "definition": "What $f(x)$ does as $x \\to \\infty$ and $x \\to -\\infty$; set by the leading term"
+  },
+  {
+   "id": "c12",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Synthetic division",
+   "definition": "Shortcut for dividing a polynomial by $(x - c)$ using only coefficients"
+  },
+  {
+   "id": "c13",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Factor Theorem",
+   "definition": "$(x - c)$ is a factor of $f(x)$ exactly when $f(c) = 0$"
+  },
+  {
+   "id": "c14",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Domain",
+   "definition": "All possible input ($x$) values of a function"
+  },
+  {
+   "id": "c15",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Range",
+   "definition": "All possible output ($y$) values of a function"
+  },
+  {
+   "id": "c16",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Positive interval",
+   "definition": "Where the graph is above the x-axis ($f(x) > 0$)"
+  },
+  {
+   "id": "c17",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Composition",
+   "definition": "$f(g(x))$: plug the output of $g$ into $f$"
+  },
+  {
+   "id": "c18",
+   "unit": "concepts",
+   "type": "term",
+   "term": "Perpendicular slopes",
+   "definition": "Negative reciprocals: product of slopes is $-1$"
+  },
+  {
+   "id": "c19",
+   "unit": "concepts",
+   "type": "mcq",
+   "prompt": "If the discriminant $b^2 - 4ac$ is negative, the quadratic has…",
+   "choices": [
+    "Two complex (non-real) solutions",
+    "Two real solutions",
+    "One real solution",
+    "No solutions at all"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c20",
+   "unit": "concepts",
+   "type": "cloze",
+   "text": "Powers of $i$ repeat every {{4|four}}: $i, -1, -i, 1$. To simplify $i^n$, use the remainder of $n \\div 4$."
+  },
+  {
+   "id": "c21",
+   "unit": "concepts",
+   "type": "tf",
+   "prompt": "When solving an inequality, you flip the inequality sign when multiplying or dividing by a negative number.",
+   "answer": true
+  },
+  {
+   "id": "c22",
+   "unit": "concepts",
+   "type": "cloze",
+   "text": "$|A| < k$ becomes an {{and}} compound inequality ($-k < A < k$); $|A| > k$ becomes an {{or}} compound inequality."
+  },
+  {
+   "id": "c23",
+   "unit": "concepts",
+   "type": "tf",
+   "prompt": "A zero with multiplicity 2 makes the graph cross the x-axis.",
+   "answer": false,
+   "explanation": "Even multiplicity → the graph touches (bounces off) the x-axis."
+  },
+  {
+   "id": "c24",
+   "unit": "concepts",
+   "type": "mcq",
+   "prompt": "A polynomial with a **negative** leading coefficient and **even** degree has end behavior…",
+   "choices": [
+    "Both ends go down",
+    "Both ends go up",
+    "Left up, right down",
+    "Left down, right up"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "f1",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Factor: $6x^2 - 14x + 4$",
+   "choices": [
+    "$2(3x-1)(x-2)$",
+    "$(6x-2)(x-2)$",
+    "$2(3x+1)(x-2)$",
+    "$2(3x-2)(x-1)$"
+   ],
+   "answer": 0,
+   "explanation": "Factor out the GCF 2: $2(3x^2-7x+2) = 2(3x-1)(x-2)$."
+  },
+  {
+   "id": "f2",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Completely factor: $3(x-1)^2 + 2(x-1) - 8$",
+   "choices": [
+    "$(x+1)(3x-7)$",
+    "$(x+2)(3x-4)$",
+    "$(3x-5)(x+1)$",
+    "$(x-2)(3x+4)$"
+   ],
+   "answer": 0,
+   "explanation": "Let $u = x-1$: $3u^2+2u-8 = (3u-4)(u+2)$. Substitute back: $(3x-7)(x+1)$."
+  },
+  {
+   "id": "f3",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Completely factor $3(x+3)^2 - 11(x+3) + 10$",
+   "choices": [
+    "$(3x+4)(x+1)$",
+    "$(3x-5)(x-2)$",
+    "$(3x-2)(x+1)$",
+    "$(3x+4)(x+5)$"
+   ],
+   "answer": 0,
+   "explanation": "Let $u = x+3$: $(3u-5)(u-2) = (3x+4)(x+1)$."
+  },
+  {
+   "id": "f4",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Write $-2(x+4)^2 - 3$ in standard form.",
+   "choices": [
+    "$-2x^2 - 16x - 35$",
+    "$-2x^2 - 16x - 19$",
+    "$-2x^2 + 16x - 35$",
+    "$-2x^2 - 8x - 35$"
+   ],
+   "answer": 0,
+   "explanation": "$-2(x^2+8x+16) - 3 = -2x^2-16x-32-3$."
+  },
+  {
+   "id": "f5",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Write in standard form: $f(x) = -3(x+4)^2 - 6$",
+   "choices": [
+    "$-3x^2 - 24x - 54$",
+    "$-3x^2 - 24x - 42$",
+    "$-3x^2 - 8x - 22$",
+    "$-3x^2 + 24x - 54$"
+   ],
+   "answer": 0,
+   "explanation": "$-3(x^2+8x+16) - 6 = -3x^2-24x-48-6$."
+  },
+  {
+   "id": "f6",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Write in standard form: $g(x) = 2(x+4)^2 - 1$",
+   "choices": [
+    "$2x^2 + 16x + 31$",
+    "$2x^2 + 8x + 15$",
+    "$2x^2 + 16x + 33$",
+    "$2x^2 + 16x + 15$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "f7",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "Simplify: $5(x-6) - 2(x+1)^2$",
+   "choices": [
+    "$-2x^2 + x - 32$",
+    "$-2x^2 + x - 28$",
+    "$-2x^2 + 9x - 32$",
+    "$-2x^2 + 5x - 31$"
+   ],
+   "answer": 0,
+   "explanation": "$5x - 30 - 2(x^2+2x+1) = -2x^2 + x - 32$."
+  },
+  {
+   "id": "f8",
+   "unit": "factor",
+   "type": "mcq",
+   "prompt": "If $f(x) = 3(x^2+4x)$ and $g(x) = 4x^2-4x+1$, find $f(x) - g(x)$.",
+   "choices": [
+    "$-x^2 + 16x - 1$",
+    "$-x^2 + 8x - 1$",
+    "$-x^2 + 8x + 1$",
+    "$-x^2 - 1$"
+   ],
+   "answer": 0,
+   "explanation": "$3x^2+12x - 4x^2 + 4x - 1$."
+  },
+  {
+   "id": "r1",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Write in simplified radical form: $3\\sqrt{75}$",
+   "choices": [
+    "$15\\sqrt{3}$",
+    "$5\\sqrt{3}$",
+    "$9\\sqrt{5}$",
+    "$25\\sqrt{3}$"
+   ],
+   "answer": 0,
+   "explanation": "$\\sqrt{75} = 5\\sqrt{3}$, times 3."
+  },
+  {
+   "id": "r2",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Simplify: $2\\sqrt{6} \\cdot 4\\sqrt{20}$",
+   "choices": [
+    "$16\\sqrt{30}$",
+    "$8\\sqrt{30}$",
+    "$32\\sqrt{30}$",
+    "$16\\sqrt{15}$"
+   ],
+   "answer": 0,
+   "explanation": "$8\\sqrt{120} = 8 \\cdot 2\\sqrt{30} = 16\\sqrt{30}$."
+  },
+  {
+   "id": "r3",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Simplify: $\\sqrt{-92}$",
+   "choices": [
+    "$2i\\sqrt{23}$",
+    "$-2\\sqrt{23}$",
+    "$4i\\sqrt{23}$",
+    "$i\\sqrt{46}$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r4",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Simplify: $i^{25}$",
+   "choices": [
+    "$i$",
+    "$-1$",
+    "$-i$",
+    "$1$"
+   ],
+   "answer": 0,
+   "explanation": "$25 \\div 4$ leaves remainder 1, so $i^{25} = i^1$."
+  },
+  {
+   "id": "r5",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Simplify: $-i^{88}$",
+   "choices": [
+    "$-1$",
+    "$1$",
+    "$i$",
+    "$-i$"
+   ],
+   "answer": 0,
+   "explanation": "$88$ is a multiple of 4, so $i^{88} = 1$ and $-i^{88} = -1$."
+  },
+  {
+   "id": "r6",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Subtract: $4(i+2) - (i+6)$",
+   "choices": [
+    "$2 + 3i$",
+    "$2 + 5i$",
+    "$14 + 3i$",
+    "$-2 + 3i$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "r7",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Multiply: $2(i-8)(3i+4)$",
+   "choices": [
+    "$-70 - 40i$",
+    "$-58 - 40i$",
+    "$-70 + 40i$",
+    "$-64 - 40i$"
+   ],
+   "answer": 0,
+   "explanation": "$(i-8)(3i+4) = 3i^2 - 20i - 32 = -35 - 20i$; double it."
+  },
+  {
+   "id": "r8",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Divide: $\\dfrac{2-2i}{3-4i}$",
+   "choices": [
+    "$\\dfrac{14}{25} + \\dfrac{2}{25}i$",
+    "$\\dfrac{-2}{25} + \\dfrac{14}{25}i$",
+    "$\\dfrac{14}{7} + \\dfrac{2}{7}i$",
+    "$\\dfrac{2}{3} + \\dfrac{1}{2}i$"
+   ],
+   "answer": 0,
+   "explanation": "Multiply by the conjugate $3+4i$: numerator $14 + 2i$, denominator $25$."
+  },
+  {
+   "id": "r9",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Write in standard form: $-\\dfrac{(3i+2)(i-1)}{4-i}$",
+   "choices": [
+    "$\\dfrac{19+9i}{17}$",
+    "$\\dfrac{-19-9i}{17}$",
+    "$\\dfrac{-19-9i}{15}$",
+    "$\\dfrac{19+9i}{15}$"
+   ],
+   "answer": 0,
+   "explanation": "$(3i+2)(i-1) = -5 - i$; negated: $5+i$. Then $\\frac{(5+i)(4+i)}{17} = \\frac{19+9i}{17}$."
+  },
+  {
+   "id": "r10",
+   "unit": "complex",
+   "type": "mcq",
+   "prompt": "Which is equivalent to $\\dfrac{2(2i-1)}{i+7}$?",
+   "choices": [
+    "$-\\dfrac{1}{5} + \\dfrac{3}{5}i$",
+    "$-\\dfrac{9}{25} + \\dfrac{3}{5}i$",
+    "$-\\dfrac{1}{5} + \\dfrac{13}{25}i$",
+    "$-\\dfrac{5}{24} + \\dfrac{15}{24}i$"
+   ],
+   "answer": 0,
+   "explanation": "$\\frac{(-2+4i)(7-i)}{50} = \\frac{-10+30i}{50}$."
+  },
+  {
+   "id": "r11",
+   "unit": "complex",
+   "type": "tf",
+   "prompt": "$i^2 = 1$",
+   "answer": false,
+   "explanation": "$i^2 = -1$."
+  },
+  {
+   "id": "fn1",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Find $f(2x)$ if $f(x) = 2x^2 + x - 1$",
+   "choices": [
+    "$8x^2 + 2x - 1$",
+    "$4x^2 + 2x - 1$",
+    "$8x^2 + 2x - 2$",
+    "$4x^2 + 2x - 2$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "fn2",
+   "unit": "functions",
+   "type": "numeric",
+   "prompt": "Evaluate $f(g(2))$ if $f(x) = x^2$ and $g(x) = x + 4$",
+   "answer": 36,
+   "tolerance": 0,
+   "explanation": "$g(2) = 6$, $f(6) = 36$."
+  },
+  {
+   "id": "fn3",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "If $h(x) = 3x^2 - 2x + 1$, find $h(3x)$ in standard form.",
+   "choices": [
+    "$27x^2 - 6x + 1$",
+    "$9x^2 - 6x + 1$",
+    "$27x^2 - 6x + 3$",
+    "$9x^2 - 2x + 1$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "fn4",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Find the intercepts of the line through $(1, -4)$ and $(3, -7)$.",
+   "choices": [
+    "$(0, -\\tfrac{5}{2})$ and $(-\\tfrac{5}{3}, 0)$",
+    "$(0, \\tfrac{11}{2})$ and $(-\\tfrac{5}{3}, 0)$",
+    "$(0, \\tfrac{11}{2})$ and $(\\tfrac{5}{3}, 0)$",
+    "$(0, -\\tfrac{5}{2})$ and $(\\tfrac{5}{3}, 0)$"
+   ],
+   "answer": 0,
+   "explanation": "Slope $-\\tfrac{3}{2}$, so $y = -\\tfrac{3}{2}x - \\tfrac{5}{2}$."
+  },
+  {
+   "id": "fn5",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Line perpendicular to $4x - 5y = 9$ through $(4, 2)$:",
+   "choices": [
+    "$5x + 4y = 28$",
+    "$5x + 4y = 20$",
+    "$-5x + 4y = 7$",
+    "$5x + 4y = 5$"
+   ],
+   "answer": 0,
+   "explanation": "Original slope $\\tfrac45$ → perpendicular slope $-\\tfrac54$: $y - 2 = -\\tfrac54(x-4)$."
+  },
+  {
+   "id": "fn6",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Write in standard form: $y - 2 = -\\tfrac{4}{5}(x+2)$",
+   "choices": [
+    "$4x + 5y = 2$",
+    "$4x + 5y = 18$",
+    "$4x - 5y = 2$",
+    "$5x + 4y = 2$"
+   ],
+   "answer": 0,
+   "explanation": "$5y - 10 = -4x - 8 \\Rightarrow 4x + 5y = 2$."
+  },
+  {
+   "id": "fn7",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Intercepts of $5x + 10y = 20$:",
+   "choices": [
+    "x-int $(4,0)$, y-int $(0,2)$",
+    "x-int $(2,0)$, y-int $(0,4)$",
+    "x-int $(4,0)$, y-int $(0,-2)$",
+    "x-int $(20,0)$, y-int $(0,10)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "fn8",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "For $g(x) = \\tfrac12|x-3| - 3$, what are the vertex and x-intercepts?",
+   "choices": [
+    "Vertex $(3,-3)$; x-ints $-3$ and $9$",
+    "Vertex $(-3,3)$; x-ints $-3$ and $9$",
+    "Vertex $(3,-3)$; x-ints $0$ and $6$",
+    "Vertex $(3,-3)$; x-ints $1.5$ and $4.5$"
+   ],
+   "answer": 0,
+   "explanation": "$\\tfrac12|x-3| = 3 \\Rightarrow |x-3| = 6$."
+  },
+  {
+   "id": "fn9",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Which is true about $g(x) = -|x-1| + 7$?",
+   "choices": [
+    "Two x-intercepts; vertex in Quadrant I",
+    "Two x-intercepts; vertex in Quadrant II",
+    "No x-intercepts; vertex in Quadrant II",
+    "No x-intercepts; vertex in Quadrant I"
+   ],
+   "answer": 0,
+   "explanation": "Vertex $(1, 7)$, opens down → crosses the x-axis twice."
+  },
+  {
+   "id": "fn10",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "For the piecewise $h(x) = 3$ when $x \\le 0$ and $-|x-2|+4$ when $x > 0$, what is $h(2)$?",
+   "choices": [
+    "$4$",
+    "$3$",
+    "$2$",
+    "$0$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s1",
+   "unit": "solve",
+   "type": "numeric",
+   "prompt": "Solve: $x + 11 = \\tfrac{3}{4}(3x + 12)$",
+   "answer": 1.6,
+   "tolerance": 0.001,
+   "explanation": "$x + 11 = \\tfrac94x + 9 \\Rightarrow 2 = \\tfrac54x \\Rightarrow x = \\tfrac85$."
+  },
+  {
+   "id": "s2",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $4x - 2 > 6$ **or** $\\tfrac13x + 2 < 0$",
+   "choices": [
+    "$(-\\infty, -6) \\cup (2, \\infty)$",
+    "$(-6, 2)$",
+    "$(-\\infty, 2) \\cup (6, \\infty)$",
+    "$(-\\infty, -2) \\cup (6, \\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s3",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $|6x - 5| + 7 = 12$",
+   "choices": [
+    "$x = 0, \\tfrac53$",
+    "$x = \\tfrac53$ only",
+    "$x = 0, -\\tfrac53$",
+    "No solution"
+   ],
+   "answer": 0,
+   "explanation": "$|6x-5| = 5 \\Rightarrow 6x - 5 = \\pm5$."
+  },
+  {
+   "id": "s4",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $5|x-3| \\ge 20$",
+   "choices": [
+    "$x \\le -1$ or $x \\ge 7$",
+    "$-1 \\le x \\le 7$",
+    "$x \\le -7$ or $x \\ge 1$",
+    "$x \\ge 7$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s5",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $|5x| = |3x + 3|$",
+   "choices": [
+    "$x = \\tfrac32, -\\tfrac38$",
+    "$x = \\tfrac32$ only",
+    "$x = -\\tfrac32, \\tfrac38$",
+    "$x = \\tfrac38, \\tfrac32$"
+   ],
+   "answer": 0,
+   "explanation": "$5x = 3x+3$ or $5x = -(3x+3)$."
+  },
+  {
+   "id": "s6",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $2|x-3| - 11 > 0$",
+   "choices": [
+    "$(-\\infty, -\\tfrac52) \\cup (\\tfrac{17}{2}, \\infty)$",
+    "$(-\\infty, \\infty)$",
+    "$(-\\tfrac52, \\infty)$",
+    "$(-\\infty, \\tfrac32) \\cup (\\tfrac{15}{2}, \\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s7",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $-3|x-2| > -15$",
+   "choices": [
+    "$(-3, 7)$",
+    "$(-\\infty,-3) \\cup (7,\\infty)$",
+    "$(-7, 3)$",
+    "$(-\\infty,-7) \\cup (3,\\infty)$"
+   ],
+   "answer": 0,
+   "explanation": "Divide by $-3$ and flip: $|x-2| < 5$."
+  },
+  {
+   "id": "s8",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $|-4x + 1| + 6 = 19$",
+   "choices": [
+    "$x = -3, \\tfrac72$",
+    "$x = 3, -\\tfrac72$",
+    "$x = -3, -5$",
+    "$x = 3, 5$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s9",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve: $\\tfrac23x - 6 < -4$ **and** $-4(x+2) \\le 0$",
+   "choices": [
+    "$[-2, 3)$",
+    "$(-\\infty,-2] \\cup (3,\\infty)$",
+    "$(-3, 2]$",
+    "$(-\\infty,-3) \\cup [2,\\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "s10",
+   "unit": "solve",
+   "type": "numeric",
+   "prompt": "Solve: $-2(\\tfrac13x + 4) = \\tfrac73(x - 2)$",
+   "answer": -1.1111,
+   "tolerance": 0.002,
+   "explanation": "Multiply by 3: $-2x - 24 = 7x - 14 \\Rightarrow x = -\\tfrac{10}{9}$."
+  },
+  {
+   "id": "s11",
+   "unit": "solve",
+   "type": "mcq",
+   "prompt": "Solve and write in interval notation: $42 - 2x > 8$",
+   "choices": [
+    "$(-\\infty, 17)$",
+    "$(17, \\infty)$",
+    "$(-\\infty, 25)$",
+    "$(-17, \\infty)$"
+   ],
+   "answer": 0,
+   "explanation": "$-2x > -34$; dividing by $-2$ flips the sign: $x < 17$."
+  },
+  {
+   "id": "q1",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $3x^2 = 12x$",
+   "choices": [
+    "$x = 0, 4$",
+    "$x = 4$",
+    "$x = 0$",
+    "None of the above"
+   ],
+   "answer": 0,
+   "explanation": "Never divide by $x$! $3x(x-4) = 0$."
+  },
+  {
+   "id": "q2",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $2x^2 = -8x$",
+   "choices": [
+    "$x = 0, -4$",
+    "$x = -4$",
+    "$x = 0, 4$",
+    "$x = 4$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q3",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $3x^2 + 6x + 12 = 0$",
+   "choices": [
+    "$x = -1 \\pm i\\sqrt{3}$",
+    "$x = -1 \\pm \\sqrt{3}$",
+    "$x = 1 \\pm i\\sqrt{3}$",
+    "$x = -2 \\pm 2i\\sqrt{3}$"
+   ],
+   "answer": 0,
+   "explanation": "$x^2 + 2x + 4 = 0 \\Rightarrow x = \\frac{-2 \\pm \\sqrt{-12}}{2}$."
+  },
+  {
+   "id": "q4",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $(x+6)^2 + 4(x+6) = 12$",
+   "choices": [
+    "$x = -12, -4$",
+    "$x = -6, 2$",
+    "$x = 12, 4$",
+    "$x = -8, 0$"
+   ],
+   "answer": 0,
+   "explanation": "$u = x+6$: $u^2+4u-12 = (u+6)(u-2)$, so $u = -6$ or $2$."
+  },
+  {
+   "id": "q5",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $-2x^2 + 10x + 12 \\ge 0$",
+   "choices": [
+    "$[-1, 6]$",
+    "$(-\\infty,-1] \\cup [6,\\infty)$",
+    "$[-6, 1]$",
+    "$[1, 6]$"
+   ],
+   "answer": 0,
+   "explanation": "Divide by $-2$ (flip): $(x-6)(x+1) \\le 0$."
+  },
+  {
+   "id": "q6",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $x^2 - 3x - 9 < 0$",
+   "choices": [
+    "$\\left(\\frac{3-3\\sqrt5}{2}, \\frac{3+3\\sqrt5}{2}\\right)$",
+    "$\\left(-\\infty, \\frac{3-3\\sqrt5}{2}\\right) \\cup \\left(\\frac{3+3\\sqrt5}{2}, \\infty\\right)$",
+    "$(-3, 3)$",
+    "$\\left(\\frac{-3-3\\sqrt5}{2}, \\frac{-3+3\\sqrt5}{2}\\right)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q7",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve and fully simplify: $(2x-1)(x+3) = 12$",
+   "choices": [
+    "$x = \\frac{-5 \\pm \\sqrt{145}}{4}$",
+    "$x = \\frac{-5 \\pm i\\sqrt{95}}{4}$",
+    "$x = \\tfrac12, -3$",
+    "$x = -\\tfrac12, 3$"
+   ],
+   "answer": 0,
+   "explanation": "Expand first! $2x^2 + 5x - 15 = 0$."
+  },
+  {
+   "id": "q8",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve: $2x^2 - 4x = 8$",
+   "choices": [
+    "$x = 1 \\pm \\sqrt{5}$",
+    "$x = 1 \\pm i\\sqrt{3}$",
+    "$x = 1 \\pm 2\\sqrt{5}$",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q9",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Solve and simplify: $(x-1)(2x+3) = 6$",
+   "choices": [
+    "$x = \\frac{-1 \\pm \\sqrt{73}}{4}$",
+    "$x = 1, -\\tfrac32$",
+    "$x = \\frac{1 \\pm \\sqrt{73}}{4}$",
+    "$x = \\frac{-1 \\pm \\sqrt{71}}{4}$"
+   ],
+   "answer": 0,
+   "explanation": "$2x^2 + x - 9 = 0$."
+  },
+  {
+   "id": "q10",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Find the x-intercepts of $f(x) = x^2 + 3x - 10$.",
+   "choices": [
+    "$(-5,0)$ and $(2,0)$",
+    "$(5,0)$ and $(-2,0)$",
+    "$(-5,0)$ and $(-2,0)$",
+    "$(5,0)$ and $(2,0)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q11",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Which is true about $f(x) = 2(2x-3)(x-4)$?",
+   "choices": [
+    "Standard form is $4x^2 - 22x + 24$",
+    "It has two negative intervals",
+    "One x-intercept is $(3,0)$",
+    "None of the above"
+   ],
+   "answer": 0,
+   "explanation": "x-intercepts are $\\tfrac32$ and $4$; it opens up, so only one negative interval."
+  },
+  {
+   "id": "q12",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Vertex of $g(x) = x^2 + 5x - 3$:",
+   "choices": [
+    "$\\left(-\\tfrac52, -\\tfrac{37}{4}\\right)$",
+    "$\\left(\\tfrac52, -\\tfrac{37}{4}\\right)$",
+    "$\\left(-\\tfrac52, -3\\right)$",
+    "$\\left(-5, -3\\right)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q13",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $h(x) = (x+2)^2 - 10$, what is the range?",
+   "choices": [
+    "$[-10, \\infty)$",
+    "$(-\\infty, -10]$",
+    "$[-2, \\infty)$",
+    "All real numbers"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q14",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $f(x) = -(x+2)(x-4)$, find the vertex.",
+   "choices": [
+    "$(1, 9)$",
+    "$(1, -9)$",
+    "$(-1, 9)$",
+    "$(2, 8)$"
+   ],
+   "answer": 0,
+   "explanation": "Vertex is halfway between $-2$ and $4$: $x = 1$, $f(1) = -(3)(-3) = 9$."
+  },
+  {
+   "id": "q15",
+   "unit": "quad",
+   "type": "numeric",
+   "prompt": "For $f(x) = 2(x-3)(x+6)$, what is the x-value of the vertex?",
+   "answer": -1.5,
+   "tolerance": 0.001
+  },
+  {
+   "id": "q16",
+   "unit": "quad",
+   "type": "numeric",
+   "prompt": "For $f(x) = 2(x-3)(x+6)$, what is the y-intercept?",
+   "answer": -36,
+   "tolerance": 0
+  },
+  {
+   "id": "q17",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $f(x) = 2(x-3)(x+6)$, the negative interval is…",
+   "choices": [
+    "$(-6, 3)$",
+    "$(-\\infty,-6) \\cup (3,\\infty)$",
+    "$(-3, 6)$",
+    "$(-\\tfrac32, \\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q18",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Quadratic with vertex $(2, 4)$ and y-intercept $(0, 5)$:",
+   "choices": [
+    "$y = \\tfrac14(x-2)^2 + 4$",
+    "$y = (x-2)^2 + 4$",
+    "$y = \\tfrac14(x+2)^2 + 4$",
+    "$y = 4(x-2)^2 + 4$"
+   ],
+   "answer": 0,
+   "explanation": "$5 = a(0-2)^2 + 4 \\Rightarrow a = \\tfrac14$."
+  },
+  {
+   "id": "q19",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Quadratic with x-intercepts $(-2,0)$, $(1,0)$ through $(-1, 5)$:",
+   "choices": [
+    "$f(x) = -\\tfrac52(x+2)(x-1)$",
+    "$f(x) = \\tfrac52(x+2)(x-1)$",
+    "$f(x) = -\\tfrac52(x-2)(x+1)$",
+    "$f(x) = -5(x+2)(x-1)$"
+   ],
+   "answer": 0,
+   "explanation": "$5 = a(1)(-2) \\Rightarrow a = -\\tfrac52$."
+  },
+  {
+   "id": "q20",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Vertex of $g(x) = -3x^2 + 2x + 1$:",
+   "choices": [
+    "$\\left(\\tfrac13, \\tfrac43\\right)$",
+    "$\\left(-\\tfrac13, \\tfrac43\\right)$",
+    "$\\left(\\tfrac13, 1\\right)$",
+    "$\\left(\\tfrac23, \\tfrac13\\right)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "q21",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "x-intercepts of $g(x) = -3x^2 + 2x + 1$:",
+   "choices": [
+    "$x = -\\tfrac13$ and $1$",
+    "$x = \\tfrac13$ and $-1$",
+    "$x = -1$ and $3$",
+    "$x = \\tfrac13$ and $1$"
+   ],
+   "answer": 0,
+   "explanation": "$3x^2 - 2x - 1 = (3x+1)(x-1)$."
+  },
+  {
+   "id": "q22",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "Intercepts of $f(x) = 2x^2 - 5x - 7$:",
+   "choices": [
+    "x: $-1, \\tfrac72$; y: $-7$",
+    "x: $1, -\\tfrac72$; y: $-7$",
+    "x: $-1, 7$; y: $-7$",
+    "x: $-\\tfrac72, 1$; y: $7$"
+   ],
+   "answer": 0,
+   "explanation": "$(2x-7)(x+1)$."
+  },
+  {
+   "id": "q23",
+   "unit": "quad",
+   "type": "order",
+   "prompt": "Order the steps to solve $x^2 + 6x - 7 = 0$ by completing the square.",
+   "sequence": [
+    "Move the constant: $x^2 + 6x = 7$",
+    "Add $(\\tfrac{b}{2})^2 = 9$ to both sides",
+    "Write as a square: $(x+3)^2 = 16$",
+    "Take square roots: $x + 3 = \\pm 4$",
+    "Solve: $x = 1$ or $x = -7$"
+   ]
+  },
+  {
+   "id": "y1",
+   "unit": "systems",
+   "type": "mcq",
+   "prompt": "Solve: $3x + y = -3$ and $2x + 3y = 6$",
+   "choices": [
+    "$\\left(-\\tfrac{15}{7}, \\tfrac{24}{7}\\right)$",
+    "$\\left(\\tfrac{15}{7}, -\\tfrac{24}{7}\\right)$",
+    "$(-3, 6)$",
+    "$(-1, 0)$"
+   ],
+   "answer": 0,
+   "explanation": "$y = -3 - 3x$; substitute: $-7x = 15$."
+  },
+  {
+   "id": "y2",
+   "unit": "systems",
+   "type": "mcq",
+   "prompt": "Solve: $-3x + y + z = -4$, $-x + 2y - 2z = 1$, $2x - y - z = -1$",
+   "choices": [
+    "$(5, 7, 4)$",
+    "$(5, 4, 7)$",
+    "$(1, 2, 3)$",
+    "$(-5, 7, 4)$"
+   ],
+   "answer": 0,
+   "explanation": "Add equations 1 and 3: $-x = -5$. Then $y + z = 11$ and $y - z = 3$."
+  },
+  {
+   "id": "y3",
+   "unit": "systems",
+   "type": "mcq",
+   "prompt": "Solve: $3x - 6 = y$ and $-6x + y = -9$",
+   "choices": [
+    "$x = 1, y = -3$",
+    "$x = 2, y = 0$",
+    "$x = 4, y = -3$",
+    "$x = -1, y = 2$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "y4",
+   "unit": "systems",
+   "type": "mcq",
+   "prompt": "Solve for $x$: $x^2 + y - 2 = 65$ and $4x + y = 7$",
+   "choices": [
+    "$x = 10, -6$",
+    "$x = -10, 6$",
+    "$x = 6, 10$",
+    "$x = \\pm 8$"
+   ],
+   "answer": 0,
+   "explanation": "$y = 7 - 4x$: $x^2 - 4x - 60 = 0 = (x-10)(x+6)$."
+  },
+  {
+   "id": "y5",
+   "unit": "systems",
+   "type": "mcq",
+   "prompt": "Intersection points of $y = (x-2)^2 + 6$ and $y = -(x-1)^2 + 11$:",
+   "choices": [
+    "$(0, 10)$ and $(3, 7)$",
+    "$(0, 6)$ and $(3, 11)$",
+    "$(1, 7)$ and $(2, 6)$",
+    "$(0, 10)$ and $(-3, 7)$"
+   ],
+   "answer": 0,
+   "explanation": "Set equal: $2x^2 - 6x = 0$, so $x = 0$ or $3$."
+  },
+  {
+   "id": "y6",
+   "unit": "systems",
+   "type": "tf",
+   "prompt": "When graphing $y > -2x + 1$, the boundary line is dashed and you shade above it.",
+   "answer": true
+  },
+  {
+   "id": "p1",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Solve: $x^6 - 5x^4 - 16x^2 + 80 = 0$",
+   "choices": [
+    "$x = \\pm2, \\pm2i, \\pm\\sqrt5$",
+    "$x = \\pm2, \\pm\\sqrt5$",
+    "$x = \\pm4, \\pm\\sqrt5$",
+    "$x = \\pm2i, \\pm5$"
+   ],
+   "answer": 0,
+   "explanation": "Group: $x^4(x^2-5) - 16(x^2-5) = (x^2-4)(x^2+4)(x^2-5)$."
+  },
+  {
+   "id": "p2",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Solve: $x^5 + x^3 + 2x^2 - 12x + 8 = 0$",
+   "choices": [
+    "$x = 1$ (double), $-2$, $\\pm 2i$",
+    "$x = 1, -2, \\pm 2$",
+    "$x = -1$ (double), $2$, $\\pm 2i$",
+    "$x = 1, 2, \\pm 2i$"
+   ],
+   "answer": 0,
+   "explanation": "$x = 1$ works twice by synthetic division, leaving $x^3+2x^2+4x+8 = (x^2+4)(x+2)$."
+  },
+  {
+   "id": "p3",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Solve $21x^5 - 8x^4 - 60x^3 - 2x^2 + 39x + 10 = 0$ given $x = \\tfrac53$ is a solution.",
+   "choices": [
+    "$x = \\tfrac53, 1, -1 \\text{ (double)}, -\\tfrac27$",
+    "$x = \\tfrac53, -1, 1 \\text{ (double)}, \\tfrac27$",
+    "$x = \\tfrac53, \\pm1, -\\tfrac27, -2$",
+    "$x = \\tfrac53, 1, -1, -\\tfrac72$"
+   ],
+   "answer": 0,
+   "explanation": "After dividing by $(3x-5)$: $3(7x^4+9x^3-5x^2-9x-2) = 3(x-1)(x+1)(7x+2)(x+1)$."
+  },
+  {
+   "id": "p4",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Possible rational zeros of $f(x) = 2x^3 + 4x^2 - 5x + 10$:",
+   "choices": [
+    "$\\pm1, \\pm2, \\pm5, \\pm10, \\pm\\tfrac12, \\pm\\tfrac52$",
+    "$\\pm1, \\pm2, \\pm5, \\pm10, \\pm\\tfrac52$",
+    "$\\pm1, \\pm2, \\pm\\tfrac12, \\pm\\tfrac15, \\pm\\tfrac25$",
+    "$\\pm1, \\pm2, \\pm\\tfrac12, \\pm\\tfrac15, \\pm\\tfrac{1}{10}, \\pm\\tfrac25$"
+   ],
+   "answer": 0,
+   "explanation": "$p$ = factors of 10, $q$ = factors of 2."
+  },
+  {
+   "id": "p5",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "x-intercepts of $f(x) = x^3 - 4x^2 - 25x + 100$:",
+   "choices": [
+    "$(5,0), (4,0), (-5,0)$",
+    "$(-2,0), (2,0), (10,0)$",
+    "$(2,0), (-4,0), (-10,0)$",
+    "$(-2,0), (4,0), (10,0)$"
+   ],
+   "answer": 0,
+   "explanation": "Group: $x^2(x-4) - 25(x-4)$."
+  },
+  {
+   "id": "p6",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "$(x-2)$ is a factor of $y = x^3 - 19x + 30$. Which is also a factor?",
+   "choices": [
+    "$(x+5)$",
+    "$(x+4)$",
+    "$(x+3)$",
+    "$(x+6)$"
+   ],
+   "answer": 0,
+   "explanation": "Quotient $x^2 + 2x - 15 = (x+5)(x-3)$."
+  },
+  {
+   "id": "p7",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Which is true about $h(x) = -x^3 + 1$?",
+   "choices": [
+    "It has both positive and negative intervals",
+    "As $x \\to \\infty$, $h(x) \\to \\infty$",
+    "As $x \\to -\\infty$, $h(x) \\to -\\infty$",
+    "It is increasing on its entire domain"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p8",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Zeros of $g(x) = -2x^3 - 3x^2 + 8x - 3$:",
+   "choices": [
+    "$x = 1, \\tfrac12, -3$",
+    "$x = -1, -\\tfrac12, 3$",
+    "$x = 1, -\\tfrac12, 3$",
+    "$x = 1, \\tfrac32, -1$"
+   ],
+   "answer": 0,
+   "explanation": "$x = 1$ works; quotient $-2x^2 - 5x + 3 = -(2x-1)(x+3)$."
+  },
+  {
+   "id": "p9",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Zeros of $h(x) = x^4 - 4x^3 - 9x^2 + 36x$:",
+   "choices": [
+    "$x = 0, 4, 3, -3$",
+    "$x = 0, -4, 3, -3$",
+    "$x = 4, 3, -3$",
+    "$x = 0, 4, 9$"
+   ],
+   "answer": 0,
+   "explanation": "$x(x-4)(x^2-9)$ by grouping."
+  },
+  {
+   "id": "p10",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Zeros of $f(x) = 2x^4 + 5x^3 - 11x^2 - 20x + 12$ given $(x+3)$ is a factor:",
+   "choices": [
+    "$x = -3, -2, 2, \\tfrac12$",
+    "$x = -3, 2, \\tfrac12$",
+    "$x = 3, -2, 2, -\\tfrac12$",
+    "$x = -3, -2, 2, 2$"
+   ],
+   "answer": 0,
+   "explanation": "Quotient $2x^3 - x^2 - 8x + 4 = (x^2-4)(2x-1)$."
+  },
+  {
+   "id": "p11",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "For $f(x) = -x^4 + 3x^3 + 3x^2 - 11x + 6$, the x-intercepts with multiplicities are…",
+   "choices": [
+    "$1$ (mult. 2), $3$, $-2$",
+    "$1$, $3$ (mult. 2), $-2$",
+    "$-1$ (mult. 2), $3$, $2$",
+    "$1$, $2$, $3$, $-2$"
+   ],
+   "answer": 0,
+   "explanation": "$f(x) = -(x-1)^2(x-3)(x+2)$."
+  },
+  {
+   "id": "p12",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "End behavior of $f(x) = -x^4 + 3x^3 + 3x^2 - 11x + 6$:",
+   "choices": [
+    "Both ends go down",
+    "Both ends go up",
+    "Left up, right down",
+    "Left down, right up"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "p13",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Negative interval(s) of $f(x) = -(x-1)^2(x-3)(x+2)$:",
+   "choices": [
+    "$(-\\infty, -2) \\cup (3, \\infty)$",
+    "$(-2, 3)$",
+    "$(-2, 1) \\cup (1, 3)$",
+    "$(-\\infty, 1)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k1",
+   "unit": "systems",
+   "type": "mcq",
+   "prompt": "Solve the system $y \\le 3x^2 - 6x + 6$ and $y > -2x + 1$: where do the boundaries intersect?",
+   "choices": [
+    "They don't. $3x^2 - 4x + 5 = 0$ has imaginary roots, so no points of intersection",
+    "At $(1, 3)$ only",
+    "At $(0, 6)$ and $(1, 3)$",
+    "At $(0, 1)$"
+   ],
+   "answer": 0,
+   "explanation": "Discriminant $16 - 60 < 0$. The solution is the region below the parabola and above the dashed line."
+  },
+  {
+   "id": "k2",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "For $f(x) = \\tfrac13x + \\tfrac12$, find the x-intercept and positive interval.",
+   "choices": [
+    "x-int $(-\\tfrac32, 0)$; positive $(-\\tfrac32, \\infty)$",
+    "x-int $(\\tfrac32, 0)$; positive $(\\tfrac32, \\infty)$",
+    "x-int $(-\\tfrac32, 0)$; positive $(-\\infty, -\\tfrac32)$",
+    "x-int $(-6, 0)$; positive $(-6, \\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k3",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "For $g(x) = \\tfrac12|x-3| - 3$, find the y-intercept and range.",
+   "choices": [
+    "y-int $(0, -\\tfrac32)$; range $[-3, \\infty)$",
+    "y-int $(0, -3)$; range $[-3, \\infty)$",
+    "y-int $(0, -\\tfrac32)$; range $(-\\infty, -3]$",
+    "y-int $(0, \\tfrac32)$; range $[3, \\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k4",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "For $g(x) = \\tfrac12|x-3| - 3$, the negative interval is…",
+   "choices": [
+    "$(-3, 9)$",
+    "$(-\\infty, -3) \\cup (9, \\infty)$",
+    "$(3, \\infty)$",
+    "$(-3, 3)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k5",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $f(x) < x^2 + 4x - 16$, rewrite in vertex form and find the boundary's x-intercepts.",
+   "choices": [
+    "$(x+2)^2 - 20$; $x = -2 \\pm 2\\sqrt5$",
+    "$(x+2)^2 - 16$; $x = -2 \\pm 4$",
+    "$(x-2)^2 - 20$; $x = 2 \\pm 2\\sqrt5$",
+    "$(x+4)^2 - 16$; $x = 0, -8$"
+   ],
+   "answer": 0,
+   "explanation": "Complete the square: $x^2 + 4x + 4 - 4 - 16$. Shade **below** a dashed parabola."
+  },
+  {
+   "id": "k6",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $h(x) = (x+2)^2 - 10$, the x-intercepts are…",
+   "choices": [
+    "$x = -2 \\pm \\sqrt{10}$",
+    "$x = 2 \\pm \\sqrt{10}$",
+    "$x = -2 \\pm 10$",
+    "$x = -12, 8$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k7",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $f(x) = -(x+2)(x-4)$, the positive interval is…",
+   "choices": [
+    "$(-2, 4)$",
+    "$(-\\infty, -2) \\cup (4, \\infty)$",
+    "$(-\\infty, 1)$",
+    "$(1, 9)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k8",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Domain of the piecewise $f(x) = -\\tfrac12x + 2$ for $x \\le -2$, $(x-3)^2 - 2$ for $x > 1$:",
+   "choices": [
+    "$(-\\infty, -2] \\cup (1, \\infty)$",
+    "$(-\\infty, \\infty)$",
+    "$(-\\infty, -2) \\cup [1, \\infty)$",
+    "$[-2, 1)$"
+   ],
+   "answer": 0,
+   "explanation": "Nothing is defined between $-2$ and $1$."
+  },
+  {
+   "id": "k9",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "Range of the piecewise $f(x) = -\\tfrac12x + 2$ for $x \\le -2$, $(x-3)^2 - 2$ for $x > 1$:",
+   "choices": [
+    "$[-2, \\infty)$",
+    "$[3, \\infty)$",
+    "$(-\\infty, \\infty)$",
+    "$[-2, 3]$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k10",
+   "unit": "functions",
+   "type": "mcq",
+   "prompt": "For $h(x) = 3$ when $x \\le 0$ and $-|x-2| + 4$ when $x > 0$, find the range and x-intercept.",
+   "choices": [
+    "Range $(-\\infty, 4]$; x-int $(6, 0)$",
+    "Range $(-\\infty, 3]$; x-int $(6, 0)$",
+    "Range $(-\\infty, 4]$; x-ints $(-2,0), (6, 0)$",
+    "Range $[3, 4]$; none"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k11",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Positive interval(s) of $h(x) = x^4 - 4x^3 - 9x^2 + 36x$:",
+   "choices": [
+    "$(-\\infty, -3) \\cup (0, 3) \\cup (4, \\infty)$",
+    "$(-3, 0) \\cup (3, 4)$",
+    "$(-\\infty, 0) \\cup (4, \\infty)$",
+    "$(-3, 3)$"
+   ],
+   "answer": 0,
+   "explanation": "$h(x) = x(x+3)(x-3)(x-4)$; even degree, positive leading coefficient: up on both ends."
+  },
+  {
+   "id": "k12",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Positive interval(s) of $f(x) = 2x^4 + 5x^3 - 11x^2 - 20x + 12$:",
+   "choices": [
+    "$(-\\infty, -3) \\cup (-2, \\tfrac12) \\cup (2, \\infty)$",
+    "$(-3, -2) \\cup (\\tfrac12, 2)$",
+    "$(-\\infty, -2) \\cup (2, \\infty)$",
+    "$(-3, 2)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k13",
+   "unit": "poly",
+   "type": "mcq",
+   "prompt": "Negative interval(s) of $g(x) = -2x^3 - 3x^2 + 8x - 3$:",
+   "choices": [
+    "$(-3, \\tfrac12) \\cup (1, \\infty)$",
+    "$(-\\infty, -3) \\cup (\\tfrac12, 1)$",
+    "$(-3, 1)$",
+    "$(1, \\infty)$"
+   ],
+   "answer": 0,
+   "explanation": "$g(x) = -(x-1)(2x-1)(x+3)$; odd degree, negative leading coefficient: starts up, ends down."
+  },
+  {
+   "id": "k14",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $f(x) = 2(x-3)(x+6)$, the increasing interval is…",
+   "choices": [
+    "$(-1.5, \\infty)$",
+    "$(-\\infty, -1.5)$",
+    "$(-6, 3)$",
+    "$(3, \\infty)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k15",
+   "unit": "quad",
+   "type": "mcq",
+   "prompt": "For $g(x) = -3x^2 + 2x + 1$, the positive interval is…",
+   "choices": [
+    "$(-\\tfrac13, 1)$",
+    "$(-\\infty, -\\tfrac13) \\cup (1, \\infty)$",
+    "$(\\tfrac13, \\infty)$",
+    "$(-1, \\tfrac13)$"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "k16",
+   "unit": "concepts",
+   "type": "tf",
+   "prompt": "Unit 4 doesn't cover finding increasing/decreasing intervals of polynomials with degree ≥ 3, or the range of even-degree polynomials with degree ≥ 4.",
+   "answer": true,
+   "explanation": "From the answer key's note: those need min/max values, which come later."
+  }
+ ]
+}

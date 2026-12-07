@@ -1,0 +1,2926 @@
+{
+ "id": "spanish-1-midterm",
+ "title": "Spanish I (Midterm)",
+ "subject": "Spanish",
+ "color": "#ef4444",
+ "icon": "🇪🇸",
+ "description": "Realidades 1: Para empezar through Capítulo 3A. Vocab plus grammar items 1–32 of the Top 50.",
+ "units": [
+  {
+   "id": "pe1",
+   "title": "PE: Saludos y la clase"
+  },
+  {
+   "id": "pe2",
+   "title": "PE: Números, hora y cuerpo"
+  },
+  {
+   "id": "pe3",
+   "title": "PE: Calendario y tiempo"
+  },
+  {
+   "id": "c1a",
+   "title": "1A: ¿Qué te gusta hacer?"
+  },
+  {
+   "id": "c1b",
+   "title": "1B: ¿Cómo eres?"
+  },
+  {
+   "id": "c2a",
+   "title": "2A: Tu día en la escuela"
+  },
+  {
+   "id": "c2b",
+   "title": "2B: Tu sala de clases"
+  },
+  {
+   "id": "c3a",
+   "title": "3A: ¿Desayuno o almuerzo?"
+  }
+ ],
+ "items": [
+  {
+   "id": "pe1-1",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Buenos días",
+   "definition": "Good morning"
+  },
+  {
+   "id": "pe1-2",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Buenas tardes",
+   "definition": "Good afternoon"
+  },
+  {
+   "id": "pe1-3",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Buenas noches",
+   "definition": "Good evening / good night"
+  },
+  {
+   "id": "pe1-4",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Cómo te llamas?",
+   "definition": "What is your name?"
+  },
+  {
+   "id": "pe1-5",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Me llamo…",
+   "definition": "My name is…",
+   "accept": [
+    "me llamo"
+   ]
+  },
+  {
+   "id": "pe1-6",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Encantado / Encantada",
+   "definition": "Delighted (to meet you)",
+   "accept": [
+    "encantado",
+    "encantada"
+   ]
+  },
+  {
+   "id": "pe1-7",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Igualmente",
+   "definition": "Likewise"
+  },
+  {
+   "id": "pe1-8",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Mucho gusto",
+   "definition": "Pleased to meet you"
+  },
+  {
+   "id": "pe1-9",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Adiós",
+   "definition": "Good-bye"
+  },
+  {
+   "id": "pe1-10",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Hasta luego",
+   "definition": "See you later"
+  },
+  {
+   "id": "pe1-11",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Hasta mañana",
+   "definition": "See you tomorrow"
+  },
+  {
+   "id": "pe1-12",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¡Nos vemos!",
+   "definition": "See you!",
+   "accept": [
+    "nos vemos"
+   ]
+  },
+  {
+   "id": "pe1-13",
+   "unit": "pe1",
+   "type": "term",
+   "term": "señor (Sr.)",
+   "definition": "sir, Mr.",
+   "accept": [
+    "señor",
+    "sr."
+   ]
+  },
+  {
+   "id": "pe1-14",
+   "unit": "pe1",
+   "type": "term",
+   "term": "señora (Sra.)",
+   "definition": "madam, Mrs.",
+   "accept": [
+    "señora",
+    "sra."
+   ]
+  },
+  {
+   "id": "pe1-15",
+   "unit": "pe1",
+   "type": "term",
+   "term": "señorita (Srta.)",
+   "definition": "miss, Miss",
+   "accept": [
+    "señorita",
+    "srta."
+   ]
+  },
+  {
+   "id": "pe1-16",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Cómo estás?",
+   "definition": "How are you? (informal)"
+  },
+  {
+   "id": "pe1-17",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Cómo está Ud.?",
+   "definition": "How are you? (formal)",
+   "accept": [
+    "¿cómo está usted?",
+    "como esta usted"
+   ]
+  },
+  {
+   "id": "pe1-18",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Qué pasa?",
+   "definition": "What's happening?"
+  },
+  {
+   "id": "pe1-19",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Qué tal?",
+   "definition": "How is it going?"
+  },
+  {
+   "id": "pe1-20",
+   "unit": "pe1",
+   "type": "term",
+   "term": "regular",
+   "definition": "okay, so-so"
+  },
+  {
+   "id": "pe1-21",
+   "unit": "pe1",
+   "type": "term",
+   "term": "nada",
+   "definition": "nothing"
+  },
+  {
+   "id": "pe1-22",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Qué quiere decir…?",
+   "definition": "What does … mean?",
+   "accept": [
+    "que quiere decir"
+   ]
+  },
+  {
+   "id": "pe1-23",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Cómo se dice…?",
+   "definition": "How do you say …?",
+   "accept": [
+    "como se dice"
+   ]
+  },
+  {
+   "id": "pe1-24",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Se dice…",
+   "definition": "You say …",
+   "accept": [
+    "se dice"
+   ]
+  },
+  {
+   "id": "pe1-25",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Levántense.",
+   "definition": "Stand up. (class command)",
+   "accept": [
+    "levántense"
+   ]
+  },
+  {
+   "id": "pe1-26",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Siéntense.",
+   "definition": "Sit down. (class command)",
+   "accept": [
+    "siéntense"
+   ]
+  },
+  {
+   "id": "pe1-27",
+   "unit": "pe1",
+   "type": "term",
+   "term": "Saquen una hoja de papel.",
+   "definition": "Take out a sheet of paper.",
+   "accept": [
+    "saquen una hoja de papel"
+   ]
+  },
+  {
+   "id": "pe1-28",
+   "unit": "pe1",
+   "type": "term",
+   "term": "el cuaderno",
+   "definition": "the notebook",
+   "accept": [
+    "cuaderno"
+   ]
+  },
+  {
+   "id": "pe1-29",
+   "unit": "pe1",
+   "type": "term",
+   "term": "el lápiz",
+   "definition": "the pencil",
+   "accept": [
+    "lápiz"
+   ]
+  },
+  {
+   "id": "pe1-30",
+   "unit": "pe1",
+   "type": "term",
+   "term": "el bolígrafo",
+   "definition": "the pen",
+   "accept": [
+    "bolígrafo"
+   ]
+  },
+  {
+   "id": "pe1-31",
+   "unit": "pe1",
+   "type": "term",
+   "term": "la carpeta",
+   "definition": "the folder",
+   "accept": [
+    "carpeta"
+   ]
+  },
+  {
+   "id": "pe1-32",
+   "unit": "pe1",
+   "type": "term",
+   "term": "la hoja de papel",
+   "definition": "the sheet of paper",
+   "accept": [
+    "hoja de papel"
+   ]
+  },
+  {
+   "id": "pe1-33",
+   "unit": "pe1",
+   "type": "term",
+   "term": "el libro",
+   "definition": "the book",
+   "accept": [
+    "libro"
+   ]
+  },
+  {
+   "id": "pe1-34",
+   "unit": "pe1",
+   "type": "term",
+   "term": "¿Cuántos?",
+   "definition": "How many?",
+   "accept": [
+    "cuántos",
+    "cuántas"
+   ]
+  },
+  {
+   "id": "pe1-35",
+   "unit": "pe1",
+   "type": "term",
+   "term": "hay",
+   "definition": "there is / there are"
+  },
+  {
+   "id": "pe1-g1",
+   "unit": "pe1",
+   "type": "mcq",
+   "prompt": "Which would you use to greet your teacher?",
+   "choices": [
+    "Usted (formal)",
+    "Tú (informal)",
+    "Either one: no difference",
+    "Vosotros"
+   ],
+   "answer": 0,
+   "explanation": "*Tú* is for friends, family, and kids. *Usted* is for adults you show respect to."
+  },
+  {
+   "id": "pe1-g2",
+   "unit": "pe1",
+   "type": "mcq",
+   "prompt": "Your best friend asks *¿Cómo estás?* Which response fits?",
+   "choices": [
+    "Muy bien, gracias. ¿Y tú?",
+    "Muy bien, gracias. ¿Y usted?",
+    "Me llamo Ana.",
+    "Hasta mañana."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pe1-g3",
+   "unit": "pe1",
+   "type": "tf",
+   "prompt": "Spanish questions start with an upside-down question mark (¿) and exclamations with ¡.",
+   "answer": true
+  },
+  {
+   "id": "pe1-g4",
+   "unit": "pe1",
+   "type": "mcq",
+   "prompt": "Which letter is in the Spanish alphabet but **not** the English one?",
+   "choices": [
+    "ñ",
+    "w",
+    "k",
+    "q"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pe1-g5",
+   "unit": "pe1",
+   "type": "mcq",
+   "prompt": "Nouns in Spanish have…",
+   "choices": [
+    "Gender (masculine/feminine) and number (singular/plural)",
+    "Only number",
+    "Only gender",
+    "Neither"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pe1-g6",
+   "unit": "pe1",
+   "type": "short",
+   "prompt": "Translate: **What does *cuaderno* mean?**",
+   "accept": [
+    "¿Qué quiere decir cuaderno?",
+    "Qué quiere decir cuaderno"
+   ]
+  },
+  {
+   "id": "pe2-1",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **15** in Spanish.",
+   "accept": [
+    "quince"
+   ]
+  },
+  {
+   "id": "pe2-2",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **16** in Spanish.",
+   "accept": [
+    "dieciséis"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "pe2-3",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **12** in Spanish.",
+   "accept": [
+    "doce"
+   ]
+  },
+  {
+   "id": "pe2-4",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **20** in Spanish.",
+   "accept": [
+    "veinte"
+   ]
+  },
+  {
+   "id": "pe2-5",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **22** in Spanish.",
+   "accept": [
+    "veintidós"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "pe2-6",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **31** in Spanish.",
+   "accept": [
+    "treinta y uno"
+   ]
+  },
+  {
+   "id": "pe2-7",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **47** in Spanish.",
+   "accept": [
+    "cuarenta y siete"
+   ]
+  },
+  {
+   "id": "pe2-8",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **58** in Spanish.",
+   "accept": [
+    "cincuenta y ocho"
+   ]
+  },
+  {
+   "id": "pe2-9",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **63** in Spanish.",
+   "accept": [
+    "sesenta y tres"
+   ]
+  },
+  {
+   "id": "pe2-10",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **75** in Spanish.",
+   "accept": [
+    "setenta y cinco"
+   ]
+  },
+  {
+   "id": "pe2-11",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **89** in Spanish.",
+   "accept": [
+    "ochenta y nueve"
+   ]
+  },
+  {
+   "id": "pe2-12",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **94** in Spanish.",
+   "accept": [
+    "noventa y cuatro"
+   ]
+  },
+  {
+   "id": "pe2-13",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Write the number **100** in Spanish.",
+   "accept": [
+    "cien"
+   ]
+  },
+  {
+   "id": "pe2-14",
+   "unit": "pe2",
+   "type": "numeric",
+   "prompt": "*Setenta y seis* = ?",
+   "answer": 76,
+   "tolerance": 0
+  },
+  {
+   "id": "pe2-15",
+   "unit": "pe2",
+   "type": "numeric",
+   "prompt": "*Sesenta y nueve* = ?",
+   "answer": 69,
+   "tolerance": 0
+  },
+  {
+   "id": "pe2-16",
+   "unit": "pe2",
+   "type": "term",
+   "term": "¿Qué hora es?",
+   "definition": "What time is it?"
+  },
+  {
+   "id": "pe2-17",
+   "unit": "pe2",
+   "type": "mcq",
+   "prompt": "How do you say **It's 1:00**?",
+   "choices": [
+    "Es la una.",
+    "Son la una.",
+    "Es las una.",
+    "Son las uno."
+   ],
+   "answer": 0,
+   "explanation": "Use *es la* for 1:00 only; *son las* for every other hour."
+  },
+  {
+   "id": "pe2-18",
+   "unit": "pe2",
+   "type": "mcq",
+   "prompt": "*Son las tres y media* means…",
+   "choices": [
+    "It's 3:30",
+    "It's 3:15",
+    "It's 2:30",
+    "It's 3:45"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pe2-19",
+   "unit": "pe2",
+   "type": "mcq",
+   "prompt": "*Son las ocho y cuarto* means…",
+   "choices": [
+    "It's 8:15",
+    "It's 8:45",
+    "It's 8:04",
+    "It's 7:45"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pe2-20",
+   "unit": "pe2",
+   "type": "short",
+   "prompt": "Translate: **It's 4:10.**",
+   "accept": [
+    "Son las cuatro y diez"
+   ]
+  },
+  {
+   "id": "pe2-21",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la cabeza",
+   "definition": "the head",
+   "accept": [
+    "cabeza"
+   ]
+  },
+  {
+   "id": "pe2-22",
+   "unit": "pe2",
+   "type": "term",
+   "term": "el brazo",
+   "definition": "the arm",
+   "accept": [
+    "brazo"
+   ]
+  },
+  {
+   "id": "pe2-23",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la mano",
+   "definition": "the hand",
+   "accept": [
+    "mano"
+   ]
+  },
+  {
+   "id": "pe2-24",
+   "unit": "pe2",
+   "type": "term",
+   "term": "el pie",
+   "definition": "the foot",
+   "accept": [
+    "pie"
+   ]
+  },
+  {
+   "id": "pe2-25",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la pierna",
+   "definition": "the leg",
+   "accept": [
+    "pierna"
+   ]
+  },
+  {
+   "id": "pe2-26",
+   "unit": "pe2",
+   "type": "term",
+   "term": "el ojo",
+   "definition": "the eye",
+   "accept": [
+    "ojo"
+   ]
+  },
+  {
+   "id": "pe2-27",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la nariz",
+   "definition": "the nose",
+   "accept": [
+    "nariz"
+   ]
+  },
+  {
+   "id": "pe2-28",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la boca",
+   "definition": "the mouth",
+   "accept": [
+    "boca"
+   ]
+  },
+  {
+   "id": "pe2-29",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la oreja",
+   "definition": "the ear",
+   "accept": [
+    "oreja"
+   ]
+  },
+  {
+   "id": "pe2-30",
+   "unit": "pe2",
+   "type": "term",
+   "term": "el estómago",
+   "definition": "the stomach",
+   "accept": [
+    "estómago"
+   ]
+  },
+  {
+   "id": "pe2-31",
+   "unit": "pe2",
+   "type": "term",
+   "term": "la espalda",
+   "definition": "the back",
+   "accept": [
+    "espalda"
+   ]
+  },
+  {
+   "id": "pe2-32",
+   "unit": "pe2",
+   "type": "term",
+   "term": "el dedo",
+   "definition": "the finger",
+   "accept": [
+    "dedo"
+   ]
+  },
+  {
+   "id": "pe2-33",
+   "unit": "pe2",
+   "type": "term",
+   "term": "Me duele…",
+   "definition": "My … hurts",
+   "accept": [
+    "me duele"
+   ]
+  },
+  {
+   "id": "pe3-1",
+   "unit": "pe3",
+   "type": "order",
+   "prompt": "Put the days of the week in order (Spanish calendars start on Monday).",
+   "sequence": [
+    "lunes",
+    "martes",
+    "miércoles",
+    "jueves",
+    "viernes",
+    "sábado",
+    "domingo"
+   ]
+  },
+  {
+   "id": "pe3-2",
+   "unit": "pe3",
+   "type": "term",
+   "term": "miércoles",
+   "definition": "Wednesday"
+  },
+  {
+   "id": "pe3-3",
+   "unit": "pe3",
+   "type": "term",
+   "term": "sábado",
+   "definition": "Saturday"
+  },
+  {
+   "id": "pe3-4",
+   "unit": "pe3",
+   "type": "term",
+   "term": "jueves",
+   "definition": "Thursday"
+  },
+  {
+   "id": "pe3-5",
+   "unit": "pe3",
+   "type": "order",
+   "prompt": "Put the months in order.",
+   "sequence": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio"
+   ]
+  },
+  {
+   "id": "pe3-6",
+   "unit": "pe3",
+   "type": "order",
+   "prompt": "Put the months in order.",
+   "sequence": [
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
+   ]
+  },
+  {
+   "id": "pe3-7",
+   "unit": "pe3",
+   "type": "tf",
+   "prompt": "Days of the week and months are capitalized in Spanish.",
+   "answer": false,
+   "explanation": "They're lowercase: *lunes*, *enero*."
+  },
+  {
+   "id": "pe3-8",
+   "unit": "pe3",
+   "type": "term",
+   "term": "¿Cuál es la fecha?",
+   "definition": "What is the date?"
+  },
+  {
+   "id": "pe3-9",
+   "unit": "pe3",
+   "type": "mcq",
+   "prompt": "How do you say **It's March 1st**?",
+   "choices": [
+    "Es el primero de marzo.",
+    "Es el uno de marzo.",
+    "Es marzo uno.",
+    "Es la primera de marzo."
+   ],
+   "answer": 0,
+   "explanation": "The 1st uses *primero*; other dates use the plain number: *el dos de marzo*."
+  },
+  {
+   "id": "pe3-10",
+   "unit": "pe3",
+   "type": "short",
+   "prompt": "Translate: **It's May 14th.**",
+   "accept": [
+    "Es el catorce de mayo"
+   ]
+  },
+  {
+   "id": "pe3-11",
+   "unit": "pe3",
+   "type": "term",
+   "term": "hoy",
+   "definition": "today"
+  },
+  {
+   "id": "pe3-11b",
+   "unit": "pe3",
+   "type": "term",
+   "term": "mañana",
+   "definition": "tomorrow"
+  },
+  {
+   "id": "pe3-12",
+   "unit": "pe3",
+   "type": "term",
+   "term": "¿Qué tiempo hace?",
+   "definition": "What's the weather like?"
+  },
+  {
+   "id": "pe3-13",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Hace calor.",
+   "definition": "It's hot.",
+   "accept": [
+    "hace calor"
+   ]
+  },
+  {
+   "id": "pe3-14",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Hace frío.",
+   "definition": "It's cold.",
+   "accept": [
+    "hace frío"
+   ]
+  },
+  {
+   "id": "pe3-15",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Hace sol.",
+   "definition": "It's sunny.",
+   "accept": [
+    "hace sol"
+   ]
+  },
+  {
+   "id": "pe3-16",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Hace viento.",
+   "definition": "It's windy.",
+   "accept": [
+    "hace viento"
+   ]
+  },
+  {
+   "id": "pe3-17",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Hace buen tiempo.",
+   "definition": "The weather is nice.",
+   "accept": [
+    "hace buen tiempo"
+   ]
+  },
+  {
+   "id": "pe3-18",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Hace mal tiempo.",
+   "definition": "The weather is bad.",
+   "accept": [
+    "hace mal tiempo"
+   ]
+  },
+  {
+   "id": "pe3-19",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Llueve.",
+   "definition": "It's raining.",
+   "accept": [
+    "llueve"
+   ]
+  },
+  {
+   "id": "pe3-20",
+   "unit": "pe3",
+   "type": "term",
+   "term": "Nieva.",
+   "definition": "It's snowing.",
+   "accept": [
+    "nieva"
+   ]
+  },
+  {
+   "id": "pe3-21",
+   "unit": "pe3",
+   "type": "term",
+   "term": "la primavera",
+   "definition": "spring",
+   "accept": [
+    "primavera"
+   ]
+  },
+  {
+   "id": "pe3-22",
+   "unit": "pe3",
+   "type": "term",
+   "term": "el verano",
+   "definition": "summer",
+   "accept": [
+    "verano"
+   ]
+  },
+  {
+   "id": "pe3-23",
+   "unit": "pe3",
+   "type": "term",
+   "term": "el otoño",
+   "definition": "fall, autumn",
+   "accept": [
+    "otoño"
+   ]
+  },
+  {
+   "id": "pe3-24",
+   "unit": "pe3",
+   "type": "term",
+   "term": "el invierno",
+   "definition": "winter",
+   "accept": [
+    "invierno"
+   ]
+  },
+  {
+   "id": "1a-1",
+   "unit": "c1a",
+   "type": "term",
+   "term": "bailar",
+   "definition": "to dance"
+  },
+  {
+   "id": "1a-2",
+   "unit": "c1a",
+   "type": "term",
+   "term": "cantar",
+   "definition": "to sing"
+  },
+  {
+   "id": "1a-3",
+   "unit": "c1a",
+   "type": "term",
+   "term": "correr",
+   "definition": "to run"
+  },
+  {
+   "id": "1a-4",
+   "unit": "c1a",
+   "type": "term",
+   "term": "dibujar",
+   "definition": "to draw"
+  },
+  {
+   "id": "1a-5",
+   "unit": "c1a",
+   "type": "term",
+   "term": "escuchar música",
+   "definition": "to listen to music"
+  },
+  {
+   "id": "1a-6",
+   "unit": "c1a",
+   "type": "term",
+   "term": "esquiar",
+   "definition": "to ski"
+  },
+  {
+   "id": "1a-7",
+   "unit": "c1a",
+   "type": "term",
+   "term": "hablar por teléfono",
+   "definition": "to talk on the phone"
+  },
+  {
+   "id": "1a-8",
+   "unit": "c1a",
+   "type": "term",
+   "term": "ir a la escuela",
+   "definition": "to go to school"
+  },
+  {
+   "id": "1a-9",
+   "unit": "c1a",
+   "type": "term",
+   "term": "jugar videojuegos",
+   "definition": "to play video games"
+  },
+  {
+   "id": "1a-10",
+   "unit": "c1a",
+   "type": "term",
+   "term": "leer revistas",
+   "definition": "to read magazines"
+  },
+  {
+   "id": "1a-11",
+   "unit": "c1a",
+   "type": "term",
+   "term": "montar en bicicleta",
+   "definition": "to ride a bicycle"
+  },
+  {
+   "id": "1a-12",
+   "unit": "c1a",
+   "type": "term",
+   "term": "montar en monopatín",
+   "definition": "to skateboard"
+  },
+  {
+   "id": "1a-13",
+   "unit": "c1a",
+   "type": "term",
+   "term": "nadar",
+   "definition": "to swim"
+  },
+  {
+   "id": "1a-14",
+   "unit": "c1a",
+   "type": "term",
+   "term": "pasar tiempo con mis amigos",
+   "definition": "to spend time with my friends"
+  },
+  {
+   "id": "1a-15",
+   "unit": "c1a",
+   "type": "term",
+   "term": "patinar",
+   "definition": "to skate"
+  },
+  {
+   "id": "1a-16",
+   "unit": "c1a",
+   "type": "term",
+   "term": "practicar deportes",
+   "definition": "to play sports"
+  },
+  {
+   "id": "1a-17",
+   "unit": "c1a",
+   "type": "term",
+   "term": "tocar la guitarra",
+   "definition": "to play the guitar"
+  },
+  {
+   "id": "1a-18",
+   "unit": "c1a",
+   "type": "term",
+   "term": "trabajar",
+   "definition": "to work"
+  },
+  {
+   "id": "1a-19",
+   "unit": "c1a",
+   "type": "term",
+   "term": "usar la computadora",
+   "definition": "to use the computer"
+  },
+  {
+   "id": "1a-20",
+   "unit": "c1a",
+   "type": "term",
+   "term": "ver la tele",
+   "definition": "to watch television"
+  },
+  {
+   "id": "1a-21",
+   "unit": "c1a",
+   "type": "term",
+   "term": "¿Qué te gusta hacer?",
+   "definition": "What do you like to do?"
+  },
+  {
+   "id": "1a-22",
+   "unit": "c1a",
+   "type": "term",
+   "term": "Me gusta…",
+   "definition": "I like…",
+   "accept": [
+    "me gusta"
+   ]
+  },
+  {
+   "id": "1a-23",
+   "unit": "c1a",
+   "type": "term",
+   "term": "No me gusta…",
+   "definition": "I don't like…",
+   "accept": [
+    "no me gusta"
+   ]
+  },
+  {
+   "id": "1a-24",
+   "unit": "c1a",
+   "type": "term",
+   "term": "Me gusta más…",
+   "definition": "I like … better",
+   "accept": [
+    "me gusta más"
+   ]
+  },
+  {
+   "id": "1a-25",
+   "unit": "c1a",
+   "type": "term",
+   "term": "Me gusta mucho…",
+   "definition": "I like … a lot",
+   "accept": [
+    "me gusta mucho"
+   ]
+  },
+  {
+   "id": "1a-26",
+   "unit": "c1a",
+   "type": "term",
+   "term": "A mí también.",
+   "definition": "I do too. / Me too.",
+   "accept": [
+    "a mí también"
+   ]
+  },
+  {
+   "id": "1a-27",
+   "unit": "c1a",
+   "type": "term",
+   "term": "A mí tampoco.",
+   "definition": "I don't either. / Me neither.",
+   "accept": [
+    "a mí tampoco"
+   ]
+  },
+  {
+   "id": "1a-28",
+   "unit": "c1a",
+   "type": "term",
+   "term": "ni… ni…",
+   "definition": "neither … nor …, not … or …",
+   "accept": [
+    "ni ni"
+   ]
+  },
+  {
+   "id": "1a-29",
+   "unit": "c1a",
+   "type": "term",
+   "term": "¿Y a ti?",
+   "definition": "And you? (do you like it?)",
+   "accept": [
+    "y a ti"
+   ]
+  },
+  {
+   "id": "1a-30",
+   "unit": "c1a",
+   "type": "term",
+   "term": "pero",
+   "definition": "but"
+  },
+  {
+   "id": "1a-g1",
+   "unit": "c1a",
+   "type": "mcq",
+   "prompt": "Which sentence is correct for **I like to swim**?",
+   "choices": [
+    "Me gusta nadar.",
+    "Yo gusta nadar.",
+    "Me gusto nadar.",
+    "Yo me gusta nadar."
+   ],
+   "answer": 0,
+   "explanation": "Use *me gusta* (or *a mí me gusta*), never *yo gusta*."
+  },
+  {
+   "id": "1a-g2",
+   "unit": "c1a",
+   "type": "mcq",
+   "prompt": "Your friend says *Me gusta nadar.* You like it too. You say…",
+   "choices": [
+    "A mí también.",
+    "A mí tampoco.",
+    "A ti también.",
+    "Yo también gusta."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1a-g3",
+   "unit": "c1a",
+   "type": "mcq",
+   "prompt": "Your friend says *No me gusta cantar.* You don't either. You say…",
+   "choices": [
+    "A mí tampoco.",
+    "A mí también.",
+    "No me gusta también.",
+    "A ti tampoco."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "1a-g4",
+   "unit": "c1a",
+   "type": "mcq",
+   "prompt": "How do you say **I don't like to dance at all**?",
+   "choices": [
+    "No me gusta nada bailar.",
+    "Me gusta nada bailar.",
+    "No me gusta bailar mucho.",
+    "Nada me bailar."
+   ],
+   "answer": 0,
+   "explanation": "Double negative: *no … nada*."
+  },
+  {
+   "id": "1a-g5",
+   "unit": "c1a",
+   "type": "multi",
+   "prompt": "Spanish infinitives end in…",
+   "choices": [
+    "-ar",
+    "-er",
+    "-ir",
+    "-or"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "1a-g6",
+   "unit": "c1a",
+   "type": "term",
+   "term": "Cognate",
+   "definition": "Word that looks and means about the same in two languages (computadora = computer)",
+   "accept": [
+    "cognates"
+   ]
+  },
+  {
+   "id": "1a-g7",
+   "unit": "c1a",
+   "type": "short",
+   "prompt": "Translate: **I like neither to run nor to swim.**",
+   "accept": [
+    "No me gusta ni correr ni nadar"
+   ]
+  },
+  {
+   "id": "1a-g8",
+   "unit": "c1a",
+   "type": "cloze",
+   "text": "—¿Te gusta esquiar? —No, no me gusta {{nada}}. ¿Y a ti? —A mí {{tampoco}}."
+  },
+  {
+   "id": "1b-1",
+   "unit": "c1b",
+   "type": "term",
+   "term": "artístico, -a",
+   "definition": "artistic",
+   "accept": [
+    "artístico",
+    "artística"
+   ]
+  },
+  {
+   "id": "1b-2",
+   "unit": "c1b",
+   "type": "term",
+   "term": "atrevido, -a",
+   "definition": "daring",
+   "accept": [
+    "atrevido",
+    "atrevida"
+   ]
+  },
+  {
+   "id": "1b-3",
+   "unit": "c1b",
+   "type": "term",
+   "term": "deportista",
+   "definition": "sports-minded, athletic"
+  },
+  {
+   "id": "1b-4",
+   "unit": "c1b",
+   "type": "term",
+   "term": "desordenado, -a",
+   "definition": "messy",
+   "accept": [
+    "desordenado",
+    "desordenada"
+   ]
+  },
+  {
+   "id": "1b-5",
+   "unit": "c1b",
+   "type": "term",
+   "term": "ordenado, -a",
+   "definition": "neat",
+   "accept": [
+    "ordenado",
+    "ordenada"
+   ]
+  },
+  {
+   "id": "1b-6",
+   "unit": "c1b",
+   "type": "term",
+   "term": "estudioso, -a",
+   "definition": "studious",
+   "accept": [
+    "estudioso",
+    "estudiosa"
+   ]
+  },
+  {
+   "id": "1b-7",
+   "unit": "c1b",
+   "type": "term",
+   "term": "gracioso, -a",
+   "definition": "funny",
+   "accept": [
+    "gracioso",
+    "graciosa"
+   ]
+  },
+  {
+   "id": "1b-8",
+   "unit": "c1b",
+   "type": "term",
+   "term": "impaciente",
+   "definition": "impatient"
+  },
+  {
+   "id": "1b-9",
+   "unit": "c1b",
+   "type": "term",
+   "term": "paciente",
+   "definition": "patient"
+  },
+  {
+   "id": "1b-10",
+   "unit": "c1b",
+   "type": "term",
+   "term": "inteligente",
+   "definition": "intelligent"
+  },
+  {
+   "id": "1b-11",
+   "unit": "c1b",
+   "type": "term",
+   "term": "perezoso, -a",
+   "definition": "lazy",
+   "accept": [
+    "perezoso",
+    "perezosa"
+   ]
+  },
+  {
+   "id": "1b-12",
+   "unit": "c1b",
+   "type": "term",
+   "term": "trabajador, -a",
+   "definition": "hardworking",
+   "accept": [
+    "trabajador",
+    "trabajadora"
+   ]
+  },
+  {
+   "id": "1b-13",
+   "unit": "c1b",
+   "type": "term",
+   "term": "reservado, -a",
+   "definition": "reserved, shy",
+   "accept": [
+    "reservado",
+    "reservada"
+   ]
+  },
+  {
+   "id": "1b-14",
+   "unit": "c1b",
+   "type": "term",
+   "term": "sociable",
+   "definition": "sociable, outgoing"
+  },
+  {
+   "id": "1b-15",
+   "unit": "c1b",
+   "type": "term",
+   "term": "simpático, -a",
+   "definition": "nice, friendly",
+   "accept": [
+    "simpático",
+    "simpática"
+   ]
+  },
+  {
+   "id": "1b-16",
+   "unit": "c1b",
+   "type": "term",
+   "term": "talentoso, -a",
+   "definition": "talented",
+   "accept": [
+    "talentoso",
+    "talentosa"
+   ]
+  },
+  {
+   "id": "1b-17",
+   "unit": "c1b",
+   "type": "term",
+   "term": "serio, -a",
+   "definition": "serious",
+   "accept": [
+    "serio",
+    "seria"
+   ]
+  },
+  {
+   "id": "1b-18",
+   "unit": "c1b",
+   "type": "term",
+   "term": "¿Cómo eres?",
+   "definition": "What are you like?"
+  },
+  {
+   "id": "1b-19",
+   "unit": "c1b",
+   "type": "term",
+   "term": "¿Cómo es?",
+   "definition": "What is he/she like?"
+  },
+  {
+   "id": "1b-20",
+   "unit": "c1b",
+   "type": "term",
+   "term": "Soy… / No soy…",
+   "definition": "I am… / I am not…",
+   "accept": [
+    "soy"
+   ]
+  },
+  {
+   "id": "1b-21",
+   "unit": "c1b",
+   "type": "term",
+   "term": "según mi familia",
+   "definition": "according to my family"
+  },
+  {
+   "id": "1b-22",
+   "unit": "c1b",
+   "type": "term",
+   "term": "muy",
+   "definition": "very"
+  },
+  {
+   "id": "1b-23",
+   "unit": "c1b",
+   "type": "term",
+   "term": "el chico / la chica",
+   "definition": "the boy / the girl",
+   "accept": [
+    "chico",
+    "chica"
+   ]
+  },
+  {
+   "id": "1b-g1",
+   "unit": "c1b",
+   "type": "mcq",
+   "prompt": "María es muy ___.",
+   "choices": [
+    "simpática",
+    "simpático",
+    "simpáticos",
+    "simpáticas"
+   ],
+   "answer": 0,
+   "explanation": "Adjectives agree with the noun: María is feminine singular → *-a*."
+  },
+  {
+   "id": "1b-g2",
+   "unit": "c1b",
+   "type": "mcq",
+   "prompt": "Juan es ___. (*sporty*)",
+   "choices": [
+    "deportista",
+    "deportisto",
+    "deportistos",
+    "deportiva"
+   ],
+   "answer": 0,
+   "explanation": "*Deportista* stays the same for males and females."
+  },
+  {
+   "id": "1b-g3",
+   "unit": "c1b",
+   "type": "mcq",
+   "prompt": "Which adjective does **not** change for masculine/feminine?",
+   "choices": [
+    "paciente",
+    "ordenado",
+    "gracioso",
+    "serio"
+   ],
+   "answer": 0,
+   "explanation": "Adjectives ending in *-e* (and most ending in a consonant) are the same for both."
+  },
+  {
+   "id": "1b-g4",
+   "unit": "c1b",
+   "type": "mcq",
+   "prompt": "Correct word order for **a funny boy**:",
+   "choices": [
+    "un chico gracioso",
+    "un gracioso chico",
+    "gracioso un chico",
+    "el chico graciosa"
+   ],
+   "answer": 0,
+   "explanation": "Adjectives usually come **after** the noun in Spanish."
+  },
+  {
+   "id": "1b-g5",
+   "unit": "c1b",
+   "type": "multi",
+   "prompt": "Which are **definite** articles (\"the\")?",
+   "choices": [
+    "el",
+    "la",
+    "un",
+    "una"
+   ],
+   "answers": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1b-g6",
+   "unit": "c1b",
+   "type": "multi",
+   "prompt": "Which are **indefinite** articles (\"a/an\")?",
+   "choices": [
+    "un",
+    "una",
+    "el",
+    "la"
+   ],
+   "answers": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "1b-g7",
+   "unit": "c1b",
+   "type": "cloze",
+   "text": "{{La}} chica es {{trabajadora}}, pero {{el}} chico es perezoso."
+  },
+  {
+   "id": "2a-1",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la clase de arte",
+   "definition": "art class",
+   "accept": [
+    "arte"
+   ]
+  },
+  {
+   "id": "2a-2",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la clase de ciencias naturales",
+   "definition": "science class",
+   "accept": [
+    "ciencias naturales"
+   ]
+  },
+  {
+   "id": "2a-3",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la clase de ciencias sociales",
+   "definition": "social studies class",
+   "accept": [
+    "ciencias sociales"
+   ]
+  },
+  {
+   "id": "2a-4",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la clase de educación física",
+   "definition": "physical education (P.E.) class",
+   "accept": [
+    "educación física"
+   ]
+  },
+  {
+   "id": "2a-5",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la clase de matemáticas",
+   "definition": "mathematics class",
+   "accept": [
+    "matemáticas"
+   ]
+  },
+  {
+   "id": "2a-6",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la clase de tecnología",
+   "definition": "technology / computer class",
+   "accept": [
+    "tecnología"
+   ]
+  },
+  {
+   "id": "2a-7",
+   "unit": "c2a",
+   "type": "term",
+   "term": "el almuerzo",
+   "definition": "lunch",
+   "accept": [
+    "almuerzo"
+   ]
+  },
+  {
+   "id": "2a-8",
+   "unit": "c2a",
+   "type": "term",
+   "term": "el horario",
+   "definition": "schedule",
+   "accept": [
+    "horario"
+   ]
+  },
+  {
+   "id": "2a-9",
+   "unit": "c2a",
+   "type": "term",
+   "term": "en la primera hora",
+   "definition": "in the first hour (class period)",
+   "accept": [
+    "primera hora"
+   ]
+  },
+  {
+   "id": "2a-10",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la tarea",
+   "definition": "homework",
+   "accept": [
+    "tarea"
+   ]
+  },
+  {
+   "id": "2a-11",
+   "unit": "c2a",
+   "type": "term",
+   "term": "el diccionario",
+   "definition": "dictionary",
+   "accept": [
+    "diccionario"
+   ]
+  },
+  {
+   "id": "2a-12",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la calculadora",
+   "definition": "calculator",
+   "accept": [
+    "calculadora"
+   ]
+  },
+  {
+   "id": "2a-13",
+   "unit": "c2a",
+   "type": "term",
+   "term": "la carpeta de argollas",
+   "definition": "three-ring binder",
+   "accept": [
+    "carpeta de argollas"
+   ]
+  },
+  {
+   "id": "2a-14",
+   "unit": "c2a",
+   "type": "term",
+   "term": "el profesor / la profesora",
+   "definition": "teacher",
+   "accept": [
+    "profesor",
+    "profesora"
+   ]
+  },
+  {
+   "id": "2a-15",
+   "unit": "c2a",
+   "type": "term",
+   "term": "enseñar",
+   "definition": "to teach"
+  },
+  {
+   "id": "2a-16",
+   "unit": "c2a",
+   "type": "term",
+   "term": "estudiar",
+   "definition": "to study"
+  },
+  {
+   "id": "2a-17",
+   "unit": "c2a",
+   "type": "term",
+   "term": "hablar",
+   "definition": "to talk"
+  },
+  {
+   "id": "2a-18",
+   "unit": "c2a",
+   "type": "term",
+   "term": "aburrido, -a",
+   "definition": "boring",
+   "accept": [
+    "aburrido",
+    "aburrida"
+   ]
+  },
+  {
+   "id": "2a-19",
+   "unit": "c2a",
+   "type": "term",
+   "term": "divertido, -a",
+   "definition": "amusing, fun",
+   "accept": [
+    "divertido",
+    "divertida"
+   ]
+  },
+  {
+   "id": "2a-20",
+   "unit": "c2a",
+   "type": "term",
+   "term": "difícil",
+   "definition": "difficult"
+  },
+  {
+   "id": "2a-21",
+   "unit": "c2a",
+   "type": "term",
+   "term": "fácil",
+   "definition": "easy"
+  },
+  {
+   "id": "2a-22",
+   "unit": "c2a",
+   "type": "term",
+   "term": "práctico, -a",
+   "definition": "practical",
+   "accept": [
+    "práctico",
+    "práctica"
+   ]
+  },
+  {
+   "id": "2a-23",
+   "unit": "c2a",
+   "type": "term",
+   "term": "más… que",
+   "definition": "more… than",
+   "accept": [
+    "más que"
+   ]
+  },
+  {
+   "id": "2a-24",
+   "unit": "c2a",
+   "type": "term",
+   "term": "para",
+   "definition": "for"
+  },
+  {
+   "id": "2a-g1",
+   "unit": "c2a",
+   "type": "order",
+   "prompt": "Put the ordinal numbers in order.",
+   "sequence": [
+    "primero",
+    "segundo",
+    "tercero",
+    "cuarto",
+    "quinto",
+    "sexto",
+    "séptimo",
+    "octavo",
+    "noveno",
+    "décimo"
+   ]
+  },
+  {
+   "id": "2a-g2",
+   "unit": "c2a",
+   "type": "mcq",
+   "prompt": "Before a masculine singular noun, *primero* and *tercero* become…",
+   "choices": [
+    "primer, tercer",
+    "primera, tercera",
+    "primo, terco",
+    "They don't change"
+   ],
+   "answer": 0,
+   "explanation": "*el primer día*, *el tercer libro*."
+  },
+  {
+   "id": "2a-g3",
+   "unit": "c2a",
+   "type": "mcq",
+   "prompt": "Which subject pronoun means **we (all girls)**?",
+   "choices": [
+    "nosotras",
+    "nosotros",
+    "ellas",
+    "vosotras"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2a-g4",
+   "unit": "c2a",
+   "type": "mcq",
+   "prompt": "Which pronoun do you use for **you all** in Latin America?",
+   "choices": [
+    "ustedes",
+    "vosotros",
+    "ellos",
+    "nosotros"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2a-g5",
+   "unit": "c2a",
+   "type": "multi",
+   "prompt": "Which pronouns use the same verb form as *él* (e.g., *habla*)?",
+   "choices": [
+    "ella",
+    "usted",
+    "ustedes",
+    "tú"
+   ],
+   "answers": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "2a-g6",
+   "unit": "c2a",
+   "type": "short",
+   "prompt": "Conjugate *hablar* for **yo**.",
+   "accept": [
+    "hablo"
+   ]
+  },
+  {
+   "id": "2a-g7",
+   "unit": "c2a",
+   "type": "short",
+   "prompt": "Conjugate *estudiar* for **tú**.",
+   "accept": [
+    "estudias"
+   ]
+  },
+  {
+   "id": "2a-g8",
+   "unit": "c2a",
+   "type": "short",
+   "prompt": "Conjugate *enseñar* for **ella**.",
+   "accept": [
+    "enseña"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "2a-g9",
+   "unit": "c2a",
+   "type": "short",
+   "prompt": "Conjugate *bailar* for **nosotros**.",
+   "accept": [
+    "bailamos"
+   ]
+  },
+  {
+   "id": "2a-g10",
+   "unit": "c2a",
+   "type": "short",
+   "prompt": "Conjugate *trabajar* for **vosotros**.",
+   "accept": [
+    "trabajáis"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "2a-g11",
+   "unit": "c2a",
+   "type": "short",
+   "prompt": "Conjugate *cantar* for **ellos**.",
+   "accept": [
+    "cantan"
+   ]
+  },
+  {
+   "id": "2a-g12",
+   "unit": "c2a",
+   "type": "cloze",
+   "text": "Yo {{estudio}} matemáticas en la primera hora y mis amigos {{estudian}} ciencias."
+  },
+  {
+   "id": "2a-g13",
+   "unit": "c2a",
+   "type": "mcq",
+   "prompt": "The **-ar** present-tense endings are…",
+   "choices": [
+    "-o, -as, -a, -amos, -áis, -an",
+    "-o, -es, -e, -emos, -éis, -en",
+    "-o, -es, -e, -imos, -ís, -en",
+    "-a, -as, -a, -amos, -áis, -an"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2b-1",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la bandera",
+   "definition": "flag",
+   "accept": [
+    "bandera"
+   ]
+  },
+  {
+   "id": "2b-2",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el cartel",
+   "definition": "poster",
+   "accept": [
+    "cartel"
+   ]
+  },
+  {
+   "id": "2b-3",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el escritorio",
+   "definition": "desk (teacher's)",
+   "accept": [
+    "escritorio"
+   ]
+  },
+  {
+   "id": "2b-4",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el pupitre",
+   "definition": "student desk",
+   "accept": [
+    "pupitre"
+   ]
+  },
+  {
+   "id": "2b-5",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la mesa",
+   "definition": "table",
+   "accept": [
+    "mesa"
+   ]
+  },
+  {
+   "id": "2b-6",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la papelera",
+   "definition": "wastepaper basket",
+   "accept": [
+    "papelera"
+   ]
+  },
+  {
+   "id": "2b-7",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la puerta",
+   "definition": "door",
+   "accept": [
+    "puerta"
+   ]
+  },
+  {
+   "id": "2b-8",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la ventana",
+   "definition": "window",
+   "accept": [
+    "ventana"
+   ]
+  },
+  {
+   "id": "2b-9",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el reloj",
+   "definition": "clock",
+   "accept": [
+    "reloj"
+   ]
+  },
+  {
+   "id": "2b-10",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el sacapuntas",
+   "definition": "pencil sharpener",
+   "accept": [
+    "sacapuntas"
+   ]
+  },
+  {
+   "id": "2b-11",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la silla",
+   "definition": "chair",
+   "accept": [
+    "silla"
+   ]
+  },
+  {
+   "id": "2b-12",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la mochila",
+   "definition": "bookbag, backpack",
+   "accept": [
+    "mochila"
+   ]
+  },
+  {
+   "id": "2b-13",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la grapadora",
+   "definition": "stapler",
+   "accept": [
+    "grapadora"
+   ]
+  },
+  {
+   "id": "2b-14",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la computadora",
+   "definition": "computer",
+   "accept": [
+    "computadora"
+   ]
+  },
+  {
+   "id": "2b-15",
+   "unit": "c2b",
+   "type": "term",
+   "term": "la pantalla",
+   "definition": "(computer) screen",
+   "accept": [
+    "pantalla"
+   ]
+  },
+  {
+   "id": "2b-16",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el ratón",
+   "definition": "(computer) mouse",
+   "accept": [
+    "ratón"
+   ]
+  },
+  {
+   "id": "2b-17",
+   "unit": "c2b",
+   "type": "term",
+   "term": "el teclado",
+   "definition": "(computer) keyboard",
+   "accept": [
+    "teclado"
+   ]
+  },
+  {
+   "id": "2b-18",
+   "unit": "c2b",
+   "type": "term",
+   "term": "al lado de",
+   "definition": "next to, beside"
+  },
+  {
+   "id": "2b-19",
+   "unit": "c2b",
+   "type": "term",
+   "term": "debajo de",
+   "definition": "underneath"
+  },
+  {
+   "id": "2b-20",
+   "unit": "c2b",
+   "type": "term",
+   "term": "delante de",
+   "definition": "in front of"
+  },
+  {
+   "id": "2b-21",
+   "unit": "c2b",
+   "type": "term",
+   "term": "detrás de",
+   "definition": "behind"
+  },
+  {
+   "id": "2b-22",
+   "unit": "c2b",
+   "type": "term",
+   "term": "encima de",
+   "definition": "on top of"
+  },
+  {
+   "id": "2b-23",
+   "unit": "c2b",
+   "type": "term",
+   "term": "¿Dónde?",
+   "definition": "Where?",
+   "accept": [
+    "dónde"
+   ]
+  },
+  {
+   "id": "2b-24",
+   "unit": "c2b",
+   "type": "term",
+   "term": "aquí",
+   "definition": "here"
+  },
+  {
+   "id": "2b-24b",
+   "unit": "c2b",
+   "type": "term",
+   "term": "allí",
+   "definition": "there"
+  },
+  {
+   "id": "2b-25",
+   "unit": "c2b",
+   "type": "term",
+   "term": "Es un(a)…",
+   "definition": "It's a…",
+   "accept": [
+    "es un",
+    "es una"
+   ]
+  },
+  {
+   "id": "2b-g1",
+   "unit": "c2b",
+   "type": "mcq",
+   "prompt": "*Estar* is used for…",
+   "choices": [
+    "Location, condition, and feelings",
+    "Origin and nationality",
+    "Profession",
+    "Telling time"
+   ],
+   "answer": 0,
+   "explanation": "Remember: *how you feel and where you are, that is when you use estar*."
+  },
+  {
+   "id": "2b-g2",
+   "unit": "c2b",
+   "type": "short",
+   "prompt": "Conjugate *estar* for **yo**.",
+   "accept": [
+    "estoy"
+   ]
+  },
+  {
+   "id": "2b-g3",
+   "unit": "c2b",
+   "type": "short",
+   "prompt": "Conjugate *estar* for **tú**.",
+   "accept": [
+    "estás"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "2b-g4",
+   "unit": "c2b",
+   "type": "short",
+   "prompt": "Conjugate *estar* for **él / ella / usted**.",
+   "accept": [
+    "está"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "2b-g5",
+   "unit": "c2b",
+   "type": "short",
+   "prompt": "Conjugate *estar* for **nosotros**.",
+   "accept": [
+    "estamos"
+   ]
+  },
+  {
+   "id": "2b-g6",
+   "unit": "c2b",
+   "type": "short",
+   "prompt": "Conjugate *estar* for **vosotros**.",
+   "accept": [
+    "estáis"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "2b-g7",
+   "unit": "c2b",
+   "type": "short",
+   "prompt": "Conjugate *estar* for **ellos / ustedes**.",
+   "accept": [
+    "están"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "2b-g8",
+   "unit": "c2b",
+   "type": "cloze",
+   "text": "La mochila {{está}} debajo de la silla y los libros {{están}} encima de la mesa."
+  },
+  {
+   "id": "2b-g9",
+   "unit": "c2b",
+   "type": "mcq",
+   "prompt": "Plural of *el lápiz*:",
+   "choices": [
+    "los lápices",
+    "los lápizes",
+    "las lápices",
+    "los lápizs"
+   ],
+   "answer": 0,
+   "explanation": "*z* changes to *c* before adding *-es*."
+  },
+  {
+   "id": "2b-g10",
+   "unit": "c2b",
+   "type": "mcq",
+   "prompt": "Plural of *el reloj*:",
+   "choices": [
+    "los relojes",
+    "los relojs",
+    "las relojes",
+    "los reloj"
+   ],
+   "answer": 0,
+   "explanation": "Words ending in a consonant add *-es*."
+  },
+  {
+   "id": "2b-g11",
+   "unit": "c2b",
+   "type": "mcq",
+   "prompt": "Plural of *una silla*:",
+   "choices": [
+    "unas sillas",
+    "unos sillas",
+    "unas silla",
+    "las sillaes"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "2b-g12",
+   "unit": "c2b",
+   "type": "tf",
+   "prompt": "Nouns ending in a vowel add *-s* to become plural.",
+   "answer": true
+  },
+  {
+   "id": "3a-1",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el desayuno",
+   "definition": "breakfast",
+   "accept": [
+    "desayuno"
+   ]
+  },
+  {
+   "id": "3a-3",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el cereal",
+   "definition": "cereal",
+   "accept": [
+    "cereal"
+   ]
+  },
+  {
+   "id": "3a-4",
+   "unit": "c3a",
+   "type": "term",
+   "term": "los huevos",
+   "definition": "eggs",
+   "accept": [
+    "huevos"
+   ]
+  },
+  {
+   "id": "3a-5",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el pan",
+   "definition": "bread",
+   "accept": [
+    "pan"
+   ]
+  },
+  {
+   "id": "3a-6",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el pan tostado",
+   "definition": "toast",
+   "accept": [
+    "pan tostado"
+   ]
+  },
+  {
+   "id": "3a-7",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el tocino",
+   "definition": "bacon",
+   "accept": [
+    "tocino"
+   ]
+  },
+  {
+   "id": "3a-8",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la salchicha",
+   "definition": "sausage",
+   "accept": [
+    "salchicha"
+   ]
+  },
+  {
+   "id": "3a-9",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el yogur",
+   "definition": "yogurt",
+   "accept": [
+    "yogur"
+   ]
+  },
+  {
+   "id": "3a-10",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el jugo de naranja",
+   "definition": "orange juice",
+   "accept": [
+    "jugo de naranja"
+   ]
+  },
+  {
+   "id": "3a-11",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el jugo de manzana",
+   "definition": "apple juice",
+   "accept": [
+    "jugo de manzana"
+   ]
+  },
+  {
+   "id": "3a-12",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la leche",
+   "definition": "milk",
+   "accept": [
+    "leche"
+   ]
+  },
+  {
+   "id": "3a-13",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el café",
+   "definition": "coffee",
+   "accept": [
+    "café"
+   ]
+  },
+  {
+   "id": "3a-14",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el té helado",
+   "definition": "iced tea",
+   "accept": [
+    "té helado"
+   ]
+  },
+  {
+   "id": "3a-15",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el agua",
+   "definition": "water",
+   "accept": [
+    "agua"
+   ]
+  },
+  {
+   "id": "3a-16",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el refresco",
+   "definition": "soft drink",
+   "accept": [
+    "refresco"
+   ]
+  },
+  {
+   "id": "3a-17",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la limonada",
+   "definition": "lemonade",
+   "accept": [
+    "limonada"
+   ]
+  },
+  {
+   "id": "3a-18",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la ensalada de frutas",
+   "definition": "fruit salad",
+   "accept": [
+    "ensalada de frutas"
+   ]
+  },
+  {
+   "id": "3a-19",
+   "unit": "c3a",
+   "type": "term",
+   "term": "las fresas",
+   "definition": "strawberries",
+   "accept": [
+    "fresas"
+   ]
+  },
+  {
+   "id": "3a-20",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la galleta",
+   "definition": "cookie",
+   "accept": [
+    "galleta"
+   ]
+  },
+  {
+   "id": "3a-21",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la hamburguesa",
+   "definition": "hamburger",
+   "accept": [
+    "hamburguesa"
+   ]
+  },
+  {
+   "id": "3a-22",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el perrito caliente",
+   "definition": "hot dog",
+   "accept": [
+    "perrito caliente"
+   ]
+  },
+  {
+   "id": "3a-23",
+   "unit": "c3a",
+   "type": "term",
+   "term": "las papas fritas",
+   "definition": "French fries",
+   "accept": [
+    "papas fritas"
+   ]
+  },
+  {
+   "id": "3a-24",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la sopa de verduras",
+   "definition": "vegetable soup",
+   "accept": [
+    "sopa de verduras"
+   ]
+  },
+  {
+   "id": "3a-25",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el sándwich de jamón y queso",
+   "definition": "ham and cheese sandwich",
+   "accept": [
+    "sándwich de jamón y queso"
+   ]
+  },
+  {
+   "id": "3a-26",
+   "unit": "c3a",
+   "type": "term",
+   "term": "la manzana",
+   "definition": "apple",
+   "accept": [
+    "manzana"
+   ]
+  },
+  {
+   "id": "3a-27",
+   "unit": "c3a",
+   "type": "term",
+   "term": "el plátano",
+   "definition": "banana",
+   "accept": [
+    "plátano"
+   ]
+  },
+  {
+   "id": "3a-28",
+   "unit": "c3a",
+   "type": "term",
+   "term": "beber",
+   "definition": "to drink"
+  },
+  {
+   "id": "3a-29",
+   "unit": "c3a",
+   "type": "term",
+   "term": "comer",
+   "definition": "to eat"
+  },
+  {
+   "id": "3a-30",
+   "unit": "c3a",
+   "type": "term",
+   "term": "compartir",
+   "definition": "to share"
+  },
+  {
+   "id": "3a-31",
+   "unit": "c3a",
+   "type": "term",
+   "term": "comprender",
+   "definition": "to understand"
+  },
+  {
+   "id": "3a-32",
+   "unit": "c3a",
+   "type": "term",
+   "term": "nunca",
+   "definition": "never"
+  },
+  {
+   "id": "3a-33",
+   "unit": "c3a",
+   "type": "term",
+   "term": "siempre",
+   "definition": "always"
+  },
+  {
+   "id": "3a-34",
+   "unit": "c3a",
+   "type": "term",
+   "term": "todos los días",
+   "definition": "every day"
+  },
+  {
+   "id": "3a-35",
+   "unit": "c3a",
+   "type": "term",
+   "term": "Me encanta(n)…",
+   "definition": "I love…",
+   "accept": [
+    "me encanta",
+    "me encantan"
+   ]
+  },
+  {
+   "id": "3a-36",
+   "unit": "c3a",
+   "type": "term",
+   "term": "¡Qué asco!",
+   "definition": "How awful! / Gross!",
+   "accept": [
+    "qué asco"
+   ]
+  },
+  {
+   "id": "3a-37",
+   "unit": "c3a",
+   "type": "term",
+   "term": "por supuesto",
+   "definition": "of course"
+  },
+  {
+   "id": "3a-38",
+   "unit": "c3a",
+   "type": "term",
+   "term": "más o menos",
+   "definition": "more or less"
+  },
+  {
+   "id": "3a-39",
+   "unit": "c3a",
+   "type": "term",
+   "term": "¿Verdad?",
+   "definition": "Right?",
+   "accept": [
+    "verdad"
+   ]
+  },
+  {
+   "id": "3a-40",
+   "unit": "c3a",
+   "type": "term",
+   "term": "con",
+   "definition": "with"
+  },
+  {
+   "id": "3a-40b",
+   "unit": "c3a",
+   "type": "term",
+   "term": "sin",
+   "definition": "without"
+  },
+  {
+   "id": "3a-g1",
+   "unit": "c3a",
+   "type": "mcq",
+   "prompt": "The **-er** present-tense endings are…",
+   "choices": [
+    "-o, -es, -e, -emos, -éis, -en",
+    "-o, -as, -a, -amos, -áis, -an",
+    "-o, -es, -e, -imos, -ís, -en",
+    "-e, -es, -e, -emos, -éis, -en"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "3a-g2",
+   "unit": "c3a",
+   "type": "mcq",
+   "prompt": "The **-ir** present-tense endings are…",
+   "choices": [
+    "-o, -es, -e, -imos, -ís, -en",
+    "-o, -es, -e, -emos, -éis, -en",
+    "-o, -as, -a, -amos, -áis, -an",
+    "-o, -is, -i, -imos, -ís, -in"
+   ],
+   "answer": 0,
+   "explanation": "-er and -ir only differ in the nosotros and vosotros forms."
+  },
+  {
+   "id": "3a-g3",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *comer* for **yo**.",
+   "accept": [
+    "como"
+   ]
+  },
+  {
+   "id": "3a-g4",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *beber* for **tú**.",
+   "accept": [
+    "bebes"
+   ]
+  },
+  {
+   "id": "3a-g5",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *comprender* for **ella**.",
+   "accept": [
+    "comprende"
+   ]
+  },
+  {
+   "id": "3a-g6",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *comer* for **nosotros**.",
+   "accept": [
+    "comemos"
+   ]
+  },
+  {
+   "id": "3a-g7",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *compartir* for **nosotros**.",
+   "accept": [
+    "compartimos"
+   ]
+  },
+  {
+   "id": "3a-g8",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *beber* for **vosotros**.",
+   "accept": [
+    "bebéis"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "3a-g9",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *compartir* for **vosotros**.",
+   "accept": [
+    "compartís"
+   ],
+   "strictAccents": true
+  },
+  {
+   "id": "3a-g10",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Conjugate *compartir* for **ellos**.",
+   "accept": [
+    "comparten"
+   ]
+  },
+  {
+   "id": "3a-g11",
+   "unit": "c3a",
+   "type": "cloze",
+   "text": "Yo {{bebo}} jugo de naranja en el desayuno y mis padres {{beben}} café."
+  },
+  {
+   "id": "3a-g12",
+   "unit": "c3a",
+   "type": "cloze",
+   "text": "Nosotros {{compartimos}} las papas fritas, pero tú nunca {{compartes}} tu galleta."
+  },
+  {
+   "id": "3a-g13",
+   "unit": "c3a",
+   "type": "mcq",
+   "prompt": "Me ___ las fresas.",
+   "choices": [
+    "gustan",
+    "gusta",
+    "gusto",
+    "gustas"
+   ],
+   "answer": 0,
+   "explanation": "*Las fresas* is plural → *gustan*."
+  },
+  {
+   "id": "3a-g14",
+   "unit": "c3a",
+   "type": "mcq",
+   "prompt": "Me ___ la pizza.",
+   "choices": [
+    "encanta",
+    "encantan",
+    "encanto",
+    "encantas"
+   ],
+   "answer": 0,
+   "explanation": "*La pizza* is singular → *encanta*."
+  },
+  {
+   "id": "3a-g15",
+   "unit": "c3a",
+   "type": "mcq",
+   "prompt": "Me ___ comer y beber.",
+   "choices": [
+    "gusta",
+    "gustan",
+    "gusto",
+    "gustamos"
+   ],
+   "answer": 0,
+   "explanation": "With infinitives (even two), always use the singular *gusta*."
+  },
+  {
+   "id": "3a-g16",
+   "unit": "c3a",
+   "type": "mcq",
+   "prompt": "Los zapatos me ___ bien. (*quedar* = to fit)",
+   "choices": [
+    "quedan",
+    "queda",
+    "quedo",
+    "quedas"
+   ],
+   "answer": 0,
+   "explanation": "*Quedar* works like *gustar*: plural subject (*los zapatos*) → *quedan*."
+  },
+  {
+   "id": "3a-g17",
+   "unit": "c3a",
+   "type": "tf",
+   "prompt": "In *Me gustan los huevos*, the verb is plural because *los huevos* is plural.",
+   "answer": true
+  },
+  {
+   "id": "3a-g18",
+   "unit": "c3a",
+   "type": "short",
+   "prompt": "Translate: **I never eat breakfast.**",
+   "accept": [
+    "Nunca como el desayuno",
+    "Yo nunca como el desayuno",
+    "Nunca como desayuno",
+    "No como nunca el desayuno"
+   ]
+  }
+ ]
+}
