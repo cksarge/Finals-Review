@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import { renameId, renameKeys } from './renames';
 import { nextStat, type ItemStat } from '../engine/srs';
 import { statKey } from '../engine/session';
 
@@ -106,11 +107,21 @@ export const useProgress = create<ProgressState>()(
         return { stats: strip(s.stats), starred: strip(s.starred) };
       }),
       resetAll: () => set({ ...initial }),
-      importState: (data) => set({ ...initial, ...data }),
+      importState: (data) => set({ ...initial, ...migrateProgress(data) }),
     }),
-    { name: 'frg-progress', version: 1 },
+    { name: 'frg-progress', version: 2, migrate: (s) => migrateProgress(s as Partial<ProgressState>) as ProgressState },
   ),
 );
+
+function migrateProgress(s: Partial<ProgressState>): Partial<ProgressState> {
+  return {
+    ...s,
+    stats: renameKeys(s.stats), starred: renameKeys(s.starred), highScores: renameKeys(s.highScores),
+    unitSelection: renameKeys(s.unitSelection),
+    history: s.history?.map((h) => ({ ...h, setId: renameId(h.setId) })),
+    lastSetId: s.lastSetId && renameId(s.lastSetId),
+  };
+}
 
 /** XP → level curve. Level n needs 100·n·(n-1)/2 … grows gently. */
 export function levelInfo(xp: number) {

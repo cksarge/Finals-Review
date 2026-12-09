@@ -4,7 +4,7 @@
   "subject": "History",
   "color": "#f59e0b",
   "icon": "🌍",
-  "description": "Final exam: all 77 vocab terms plus the 24 essay topics, from classical empires to Napoleon and imperialism.",
+  "description": "First semester final: all 77 vocab terms plus the 24 essay topics, from classical empires to Napoleon and imperialism.",
   "units": [
     { "id": "empires", "title": "Religion & Empires" },
     { "id": "medieval", "title": "Medieval World & Islam" },

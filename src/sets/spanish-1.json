@@ -1,10 +1,10 @@
 {
- "id": "spanish-1-midterm",
- "title": "Spanish I (Midterm)",
+ "id": "spanish-1",
+ "title": "Spanish I",
  "subject": "Spanish",
  "color": "#ef4444",
  "icon": "🇪🇸",
- "description": "Realidades 1: Para empezar through Capítulo 3A. Vocab plus grammar items 1–32 of the Top 50.",
+ "description": "First semester final: Realidades 1: Para empezar through Capítulo 3A. Vocab plus grammar items 1–32 of the Top 50.",
  "units": [
   {
    "id": "pe1",

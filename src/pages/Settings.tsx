@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { useSettings } from '../store/settings';
 import { useProgress } from '../store/progress';
+import { renameId } from '../store/renames';
 import { toast } from '../store/toasts';
 import { sfx } from '../engine/sound';
 
@@ -38,7 +39,7 @@ export default function Settings() {
       if (j.kind !== 'final-review-progress') throw new Error('Not a progress file');
       if (!confirm('Replace your current progress with this file?')) return;
       useProgress.getState().importState(j.data);
-      if (Array.isArray(j.myClasses)) useSettings.getState().set({ myClasses: j.myClasses, pickedClasses: true });
+      if (Array.isArray(j.myClasses)) useSettings.getState().set({ myClasses: [...new Set<string>((j.myClasses as string[]).map(renameId))], pickedClasses: true });
       toast({ icon: '✅', title: 'Progress restored', tone: 'good' });
     } catch (e) {
       toast({ icon: '⚠️', title: 'Could not import', body: String((e as Error).message), tone: 'bad' });

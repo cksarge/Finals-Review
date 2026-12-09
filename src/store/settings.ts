@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import { renameId } from './renames';
 import type { QuestionSet } from '../engine/schema';
 
 export interface SettingsState {
@@ -51,6 +52,12 @@ export const useSettings = create<SettingsState>()(
         return { myClasses: want ? [...cur, id] : cur.filter((x) => x !== id) };
       }),
     }),
-    { name: 'frg-settings', version: 1 },
+    {
+      name: 'frg-settings', version: 2,
+      migrate: (s) => {
+        const st = s as SettingsState;
+        return { ...st, myClasses: st.myClasses ? [...new Set(st.myClasses.map(renameId))] : null };
+      },
+    },
   ),
 );

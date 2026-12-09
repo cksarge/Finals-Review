@@ -4,7 +4,7 @@
   "subject": "Theology",
   "color": "#a855f7",
   "icon": "📖",
-  "description": "Semester 1: religion & revelation, core beliefs and creeds, Ignatian spirituality, the Bible, and Genesis 1–3.",
+  "description": "First semester final: religion & revelation, core beliefs and creeds, Ignatian spirituality, the Bible, and Genesis 1–3.",
   "units": [
     { "id": "religion", "title": "Wonder, Religion & Revelation" },
     { "id": "beliefs", "title": "Core Beliefs & Creeds" },
